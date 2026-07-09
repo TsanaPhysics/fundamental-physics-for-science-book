@@ -1,0 +1,301 @@
+
+=== chapter_01.md ===
+  # บทที่ 1: การวัด, ข้อมูล, และห้องปฏิบัติการอัจฉริยะ (Measurement, Data, and the Smart Lab)
+  L6: ## แผนบริหารการสอนประจำบท
+  L43: ## 1.1 ชีวฟิสิกส์: เมื่อฟิสิกส์พบกับชีววิทยา
+  L56: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L111: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L143: ## 1.2 การวัดและปริมาณทางกายภาพในยุคดิจิทัล
+  L240: ## 1.3 ระบบหน่วยสากล (SI Units) และหน่วยข้อมูลดิจิทัล
+  L253: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L305: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L338: ## 1.4 คำอุปสรรคและการวิเคราะห์มิติ
+  L351: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L406: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L430: ## 1.5 ความไม่แน่นอนและเลขนัยสำคัญ
+  L447: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L496: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L526: ## 1.6 สถิติพื้นฐานสำหรับการวิเคราะห์ข้อมูล
+  L539: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L608: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L639: ## 1.7 ห้องปฏิบัติการอัจฉริยะ: IoT และระบบอัตโนมัติ
+  L652: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L726: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L758: ## 1.8 ปัญญาประดิษฐ์ (AI) ในการวิเคราะห์ข้อมูลจุลชีววิทยา
+  L771: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L826: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L860: ## 1.9 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L875: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L890: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L901: ## 1.10 แบบฝึกหัดท้ายบท (ฉบับปรับปรุง)
+  L920: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L969: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+
+=== chapter_02.md ===
+  # บทที่ 2: เวกเตอร์, การเคลื่อนที่, และการนำทางในโลกจุลชีววิทยา (Vectors, Motion, and Navigation in the Microbial World)
+  L6: ## แผนบริหารการสอนประจำบท
+  L42: ## 2.1 ปริมาณสเกลาร์และปริมาณเวกเตอร์
+  L55: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  # กำหนดพารามิเตอร์
+  # คำนวณความเร็วสุทธิ
+  # แสดงผลกราฟิก
+  L122: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L157: ## 2.2 การแสดงเวกเตอร์และเวกเตอร์ในเชิงคำนวณ
+  L174: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L203: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L236: ## 2.3 พีชคณิตของเวกเตอร์และการประยุกต์ใช้ใน Machine Learning
+  L257: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  # คำนวณความคล้ายคลึงด้วย NumPy
+  # ข้อมูล Feature Vectors
+  L310: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L340: ## 2.4 การนำทางของแบคทีเรีย (Bacterial Navigation) ในอุปกรณ์ Microfluidics
+  L351: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L395: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L425: ## 2.5 ฟิสิกส์สุดขั้ว: ชีวิตที่เลขเรย์โนลด์ต่ำ
+  L438: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L481: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L509: ## 2.6 การประยุกต์ใช้ในเทคโนโลยี: คีมจับแสง (Optical Tweezers)
+  L584: ## 2.7 AI กับการถอดรหัสพฤติกรรมการเคลื่อนที่
+  L601: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L647: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L686: ## 2.8 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L701: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L716: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L727: ## 2.9 แบบฝึกหัดท้ายบท (ฉบับปรับปรุง)
+
+=== chapter_03.md ===
+  # บทที่ 3: จลนศาสตร์: การถอดรหัสการเคลื่อนที่ในโลกดิจิทัลของจุลินทรีย์ (Kinematics: Decoding Motion in the Microbial Digital World)
+  L6: ## แผนบริหารการสอนประจำบท
+  L40: ## 3.1 จลนศาสตร์: ภาษาดิจิทัลแห่งการเคลื่อนที่
+  L54: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L132: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L171: ## 3.2 การเคลื่อนที่ด้วยความเร่งคงที่และสมการพื้นฐาน
+  L183: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L216: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L258: ## 3.3 การเคลื่อนที่แบบโพรเจกไทล์: จากสปอร์สู่การวิเคราะห์ด้วย AI
+  L270: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L300: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L335: ## 3.4 การเคลื่อนที่แบบวงกลม: จากเครื่องปั่นเหวี่ยงสู่การวิเคราะห์ระดับโมเลกุล
+  L376: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L404: ## 3.5 AI กับการวิเคราะห์การเคลื่อนที่เชิงปริมาณ (Quantitative Motility Analysis)
+  # trajectory: array ของพิกัด [[x1, y1], [x2, y2], ...]
+  # ข้อมูลตัวอย่างจากการ Tracking
+  L440: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L499: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning Challenges)
+  L538: ## 3.6 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L553: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L570: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L581: ## 3.7 แบบฝึกหัดท้ายบท (ฉบับปรับปรุง)
+
+=== chapter_04.md ===
+  # บทที่ 4: พลศาสตร์: การควบคุมแรงในโลกของจุลินทรีย์ด้วยดิจิทัลและ AI (Dynamics: Controlling Forces in the Microbial World with Digital Tech and AI)
+  L6: ## แผนบริหารการสอนประจำบท
+  L39: ## 4.1 พลศาสตร์: จากกฎของนิวตันสู่การควบคุมเชิงดิจิทัล
+  L52: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L98: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อสำหรับนักศึกษา
+  L126: ## 4.2 การประยุกต์ใช้: การวัดและควบคุมแรงยึดเกาะของแบคทีเรีย
+  L139: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L182: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L215: ## 4.3 การประยุกต์ใช้: แรงในของไหลและการคัดแยกเซลล์ด้วย Microfluidics
+  L228: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L291: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L319: ## 4.4 ปัญญาประดิษฐ์กับการจำลองพลศาสตร์โมเลกุล (AI-driven Molecular Dynamics)
+  L334: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example: MLFF Inference)
+  L380: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L416: ## 4.5 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L431: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L442: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L453: ## 4.6 แบบฝึกหัดท้ายบท (Comprehensive Exercises)
+
+=== chapter_05.md ===
+  # บทที่ 5: โมเมนตัม การดล และการควบคุมการชนในโลกจุลทรรศน์ (Momentum, Impulse, and Controlling Collisions in the Microscopic World)
+  L6: ## แผนบริหารการสอนประจำบท
+  L41: ## 5.1 บทนำ: จากการชนของดวงดาวสู่การคัดแยกเซลล์
+  L54: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L105: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L140: ## 5.2 โมเมนตัมและการดล: เครื่องมือควบคุมระดับจุลภาค
+  L165: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L229: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อสำหรับนักศึกษา
+  L272: ## 5.3 การอนุรักษ์โมเมนตัม: จากการเคลื่อนที่เดี่ยวสู่พฤติกรรมกลุ่ม
+  L392: ## 5.4 การชนและการคัดแยกเซลล์ด้วย Flow Cytometry
+  L405: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L452: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L481: ## 5.5 ปัญญาประดิษฐ์กับการวิเคราะห์การชนของเซลล์
+  L494: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L566: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L598: ## 5.6 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L613: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L628: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L639: ## 5.7 แบบฝึกหัดท้ายบท (ฉบับปรับปรุง)
+
+=== chapter_06.md ===
+  # บทที่ 6: สมดุล ทอร์ก และสถาปัตยกรรมของสิ่งมีชีวิต (Equilibrium, Torque, and the Architecture of Life)
+  L6: ## แผนบริหารการสอนประจำบท
+  L42: ## 6.1 บทนำ: สถาปัตยกรรมแห่งความนิ่งและพลวัต
+  L55: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L105: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L140: ## 6.2 เงื่อนไขแห่งความสมดุล: กฎสองข้อที่ควบคุมจักรวาล
+  L157: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L198: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L239: ## 6.3 ทอร์ก: พลังแห่งการบิด
+  L252: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L290: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L325: ## 6.4 การประยุกต์ใช้ในจุลชีววิทยายุคใหม่
+  L344: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L398: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L469: ## 6.5 ปัญญาประดิษฐ์ (AI) และพลศาสตร์โมเลกุล
+  L486: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L547: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L582: ## 6.6 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L597: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L608: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L619: ## 6.7 แบบฝึกหัดท้ายบท (ปรับปรุง)
+
+=== chapter_07.md ===
+  # บทที่ 7: งาน พลังงาน และเศรษฐศาสตร์ของเซลล์ (Work, Energy, and the Economy of the Cell)
+  L6: ## แผนบริหารการสอนประจำบท
+  L42: ## 7.1 บทนำ: สกุลเงินแห่งชีวิตในยุคดิจิทัล
+  L55: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L102: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L141: ## 7.2 งานและพลังงาน: นิยามเชิงฟิสิกส์
+  L154: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L210: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L236: ## 7.3 กฎการอนุรักษ์พลังงานและพลังงานอิสระของกิ๊บส์
+  L253: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L305: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L341: ## 7.4 การประยุกต์ใช้ในจุลชีววิทยายุคใหม่
+  L453: ## 7.5 ปัญญาประดิษฐ์ (AI) ในการออกแบบยาเชิงพลังงาน
+  L466: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L514: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L542: ## 7.6 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L557: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L574: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L585: ## 7.7 แบบฝึกหัดท้ายบท (ปรับปรุง)
+
+=== chapter_08.md ===
+  # บทที่ 8: กำลังและเครื่องกลอย่างง่ายในโลกจุลภาค (Power and Simple Machines in the Micro-World)
+  L6: ## แผนบริหารการสอนประจำบท
+  L41: ## 8.1 บทนำ: จากคานงัดสู่มอเตอร์นาโน
+  L54: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L97: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L125: ## 8.2 กำลัง (Power): อัตราการทำงาน
+  L146: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L186: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L226: ## 8.3 เครื่องกลอย่างง่าย (Simple Machines)
+  L247: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L313: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L361: ## 8.4 เทคโนโลยีสมัยใหม่กับการวิเคราะห์เครื่องกลชีวภาพ
+  L460: ## 8.5 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L475: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L487: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L498: ## 8.6 แบบฝึกหัดท้ายบท (ปรับปรุง)
+
+=== chapter_09.md ===
+  # บทที่ 9: อุณหพลศาสตร์และระบบควบคุมความร้อนอัจฉริยะ (Thermodynamics and Smart Thermal Control)
+  L6: ## แผนบริหารการสอนประจำบท
+  L42: ## 9.1 บทนำ: ความร้อนกับการมีชีวิต
+  L55: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L102: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L135: ## 9.2 อุณหภูมิและความร้อน
+  L154: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L187: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L228: ## 9.3 การถ่ายเทความร้อน (Heat Transfer)
+  L299: ## 9.4 กฎของอุณหพลศาสตร์ (Laws of Thermodynamics)
+  L312: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L360: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L397: ## 9.5 เทคโนโลยีอุณหพลศาสตร์ในจุลชีววิทยายุคดิจิทัล
+  L508: ## 9.6 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L523: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L534: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L545: ## 9.7 แบบฝึกหัดท้ายบท (ปรับปรุง)
+
+=== chapter_10.md ===
+  # บทที่ 10: ไฟฟ้าสถิต ไฟฟ้ากระแส และเซนเซอร์ชีวภาพ (Electrostatics, Current, and Biosensors)
+  L6: ## แผนบริหารการสอนประจำบท
+  L42: ## 10.1 บทนำ: พลังงานไฟฟ้าในสิ่งมีชีวิต
+  L55: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L106: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L142: ## 10.2 ไฟฟ้าสถิต (Electrostatics)
+  L155: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L206: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L234: ## 10.3 ไฟฟ้ากระแส (Electric Current)
+  L247: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L275: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L307: ## 10.4 ไบโอเซนเซอร์ (Biosensors) และเทคโนโลยีสมัยใหม่
+  L320: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L370: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L420: ## 10.5 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L435: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L446: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L457: ## 10.6 แบบฝึกหัดท้ายบท (ปรับปรุง)
+  L483: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L535: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+
+=== chapter_11.md ===
+  # บทที่ 11: ทัศนศาสตร์และเทคโนโลยีการถ่ายภาพทางชีวภาพ (Optics and Bioimaging Technologies)
+  L6: ## แผนบริหารการสอนประจำบท
+  L43: ## 11.1 บทนำ: แสงและการมองเห็นโลกจุลทรรศน์
+  L56: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L94: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อสำหรับนักศึกษา
+  L122: ## 11.2 ธรรมชาติของแสง
+  L135: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L177: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L201: ## 11.3 การสะท้อนและการหักเห (Reflection and Refraction)
+  L214: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L269: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L302: ## 11.4 เลนส์และการเกิดภาพ
+  L325: ## 11.5 กล้องจุลทรรศน์ (Microscopes)
+  L364: ## 11.6 เทคโนโลยีการถ่ายภาพสมัยใหม่ (Advanced Bioimaging)
+  L373: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L424: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L468: ## 11.7 AI ในเทคโนโลยีการถ่ายภาพทางจุลชีววิทยา
+  L481: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L529: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L564: ## 11.8 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L579: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L594: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L605: ## 11.9 แบบฝึกหัดท้ายบท (ปรับปรุง)
+
+=== chapter_12.md ===
+  # บทที่ 12: ฟิสิกส์นิวเคลียร์และกัมมันตภาพรังสี (Nuclear Physics and Radioactivity)
+  L6: ## แผนบริหารการสอนประจำบท
+  L43: ## 12.1 โครงสร้างของนิวเคลียส: ใจกลางของสสาร
+  L208: ## 12.2 กัมมันตภาพรังสี: การสลายตัวของนิวเคลียสที่ไม่เสถียร
+  L225: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L262: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L376: ## 12.3 ครึ่งชีวิตและกฎการสลายตัว (Half-life and Decay Law)
+  L395: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L450: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  L555: ## 12.4 ปฏิกิริยานิวเคลียร์ (Nuclear Reactions)
+  L672: ## 12.5 ผลของรังสีต่อสิ่งมีชีวิตและจุลินทรีย์
+  L697: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L742: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning)
+  # 1. จำลอง Velocity Profile (Poiseuille Flow)
+  # 2. การคำนวณเชิงเปรียบเทียบ (Stokes Drag)
+  L863: ## 12.6 การประยุกต์ใช้กัมมันตภาพรังสีในทางจุลชีววิทยา
+  L1010: ## 12.7 ปัญญาประดิษฐ์ ดิจิทัล และ IoT กับฟิสิกส์นิวเคลียร์และการจัดการความปลอดภัยทางรังสี
+  L1023: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L1071: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  # สมการเชิงวิเคราะห์
+  # จำลองแบบ Monte Carlo (สำหรับจำนวนน้อย)
+  # จำลองการสลายตัวของ I-131 ($t_{1/2}$ = 8 วัน)
+  L1183: ## 12.8 ความปลอดภัยทางรังสี (Radiation Safety)
+  L1309: ## 12.9 การประยุกต์ใช้สามประสาน: จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)
+  L1324: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L1338: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  L1349: ## 12.10 แบบฝึกหัดท้ายบท
+  L1538: ## 12.10 สรุปท้ายบท
+  L1555: ## 1. ตัวอย่างการคำนวณแบบละเอียด (Solved Advanced Example)
+  L1601: ## 2. โจทย์ท้าทายแบบ PBL (Problem-Based Learning) 2 ข้อ
+  # ภาคผนวก
+  L1643: ## ภาคผนวก ก: ค่าคงที่ทางฟิสิกส์ที่สำคัญ
+  L1663: ## ภาคผนวก ข: คำอุปสรรค SI (SI Prefixes)
+  L1681: ## ภาคผนวก ค: สูตรคณิตศาสตร์ที่ใช้บ่อย
+  L1707: ## ภาคผนวก ง: ตารางธาตุกัมมันตรังสีที่สำคัญในจุลชีววิทยา
+  L1720: ## ภาคผนวก จ: ตารางแปลงหน่วยที่ใช้บ่อย
+  L1751: ## ภาคผนวก ฉ: ขนาดของจุลินทรีย์และโครงสร้างชีวภาพ
+  L1768: ## ภาคผนวก ช: เครื่องมือวิทยาศาสตร์และหลักฟิสิกส์ที่เกี่ยวข้อง
+  L1785: ## ภาคผนวก ซ: แหล่งเรียนรู้ออนไลน์และเครื่องมือ AI
+  # อภิธานศัพท์ฟิสิกส์สำหรับจุลชีววิทยา (Glossary)
+  # บรรณานุกรม (References)
+  # ดัชนี (Index)

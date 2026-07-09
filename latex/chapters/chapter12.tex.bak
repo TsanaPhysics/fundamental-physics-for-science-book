@@ -1,0 +1,25 @@
+\chapter{ฟิสิกส์นิวเคลียร์และปัญญาประดิษฐ์ (Nuclear Physics and AI)}
+\xrlink{sim12_decay.php}{Isotope Decay}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{ch12/cover.png}
+    \caption{การจัดการความปลอดภัยทางรังสีด้วยระบบ AI Tracking แจ้งเตือนอัจฉริยะ}
+\end{figure}
+
+\section{กัมมันตภาพรังสีและการสลายตัว}
+\parencite{krane1987nuclear} นิวเคลียสที่ไม่เสถียรจะสลายตัวโดยคัดปล่อยรังสี ($\alpha, \beta, \gamma$) ครึ่งชีวิต ($T_{1/2}$) เป็นค่าคงที่สำคัญในการคำนวณปริมาณรังสีที่เหลืออยู่
+
+\section{การประยุกต์ใช้ในเทคโนโลยีจุลชีววิทยา}
+\parencite{hershey1952} การใช้ไอโซโทปรังสีเป็นตัวติดตาม (Tracer) มีส่วนสำคัญในการค้นพบทางชีววิทยา \parencite{zagorski2014sterilization} การฉายรังสีแกมมาใช้ในการฆ่าเชื้อวัสดุอุปกรณ์การแพทย์และผลิตภัณฑ์อาหารแบบ Cold Sterilization
+
+\section{ความปลอดภัยและบทบาทของ AI}
+\parencite{iaea2018safety, icrp2007} การจัดการรังสีต้องยึดหลัก ALARA AI ช่วยในกระบวนการติดตามปริมาณรังสีแบบเรียลไทม์และแจ้งเตือนเมื่อพบความเสี่ยง \parencite{esteva2019healthcare}
+
+\section{แบบฝึกหัดท้ายบท}
+\begin{exercisebox}{นิวเคลียร์และความปลอดภัย}
+\begin{enumerate}
+    \item ฟอสฟอรัส-32 มีครึ่งชีวิต 14.3 วัน หากเริ่มต้นมีปริมาณ 100 mCi เมื่อผ่านไป 42.9 วัน จะเหลือปริมาณเท่าใด?
+    \item ออกแบบแผนผังการจัดการกากกัมมันตรังสีในห้องแล็บโดยใช้ระบบติดตามความปลอดภัยอัจฉริยะ
+\end{enumerate}
+\end{exercisebox}

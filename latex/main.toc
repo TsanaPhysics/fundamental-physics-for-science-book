@@ -1,0 +1,5 @@
+\contentsline {chapter}{คำนำ}{v}{chapter*.4}%
+\contentsline {chapter}{กิตติกรรมประกาศ}{vi}{chapter*.5}%
+\contentsline {chapter}{แผนบริหารการสอนประจำวิชา}{vii}{chapter*.6}%
+\contentsline {chapter}{\numberline {0}บทนำ: ฟิสิกส์เชิงประยุกต์สามประสาน — จุลชีววิทยา สิ่งแวดล้อม และคหกรรมศาสตร์ (Applied Physics Tri-Integration)}{1}{chapter.0}%
+\contentsline {chapter}{\numberline {1}บทที่ 1: การวัด, ข้อมูล, และห้องปฏิบัติการอัจฉริยะ (Measurement, Data, and the Smart Lab)}{4}{chapter.1}%

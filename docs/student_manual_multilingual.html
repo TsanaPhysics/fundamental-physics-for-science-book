@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FPHY 2569 Student Manual / คู่มือนักศึกษา / 学生手册</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Sans+Thai:wght@300;400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --text-dark: #1e293b;
+            --bg: #ffffff;
+            --border: #e2e8f0;
+        }
+        body {
+            font-family: 'Roboto', 'Noto Sans Thai', 'Noto Sans SC', sans-serif;
+            color: var(--text-dark);
+            background: #f8fafc;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--bg);
+            padding: 50px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+        .header h1 {
+            color: var(--primary);
+            margin: 5px 0;
+            font-size: 2.2rem;
+        }
+        .header h2 {
+            margin: 5px 0;
+            font-weight: 400;
+            color: #475569;
+        }
+        .section {
+            margin-bottom: 40px;
+            page-break-inside: avoid;
+        }
+        .section-title {
+            background: #f1f5f9;
+            padding: 10px 15px;
+            border-left: 5px solid var(--primary);
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        .section-title h3 {
+            margin: 0;
+            font-size: 1.3rem;
+            color: #0f172a;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 25px;
+        }
+        .lang-col {
+            padding: 15px;
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+        }
+        .lang-label {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        ol {
+            padding-left: 20px;
+            margin-top: 0;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .tip {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            padding: 10px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            margin-top: 15px;
+        }
+        .warning {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            padding: 10px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            margin-top: 15px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+            .print-btn {
+                display: none;
+            }
+        }
+        
+        .print-btn {
+            display: block;
+            width: 200px;
+            margin: 0 auto 30px auto;
+            padding: 12px 20px;
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-family: inherit;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
+            transition: all 0.2s;
+        }
+        .print-btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <button class="print-btn" onclick="window.print()">🖨️ Save as PDF / พิมพ์</button>
+
+    <div class="container">
+        
+        <div class="header">
+            <h1>FPHY 2569 Student Manual</h1>
+            <h2>คู่มือการใช้งานระบบสำหรับนักศึกษา</h2>
+            <h2>学生使用手册 (FPHY 2569)</h2>
+        </div>
+
+        <!-- Section 1 -->
+        <div class="section">
+            <div class="section-title">
+                <h3>1. Registration & Login / การลงทะเบียนและเข้าสู่ระบบ / 注册与登录</h3>
+            </div>
+            <div class="content-grid">
+                <!-- Thai -->
+                <div class="lang-col">
+                    <span class="lang-label">🇹🇭 ไทย</span>
+                    <ol>
+                        <li>ไปที่เว็บไซต์รายวิชา</li>
+                        <li>กรอกรหัสนักศึกษา 10 หลัก</li>
+                        <li>กรอกชื่อ-นามสกุล (ภาษาไทย) และสาขาวิชา</li>
+                        <li>กดปุ่ม <strong>"เข้าสู่ระบบ"</strong></li>
+                    </ol>
+                    <div class="tip"><strong>หมายเหตุ:</strong> หากเข้าใช้งานครั้งแรก ระบบจะสร้างบัญชีให้อัตโนมัติ</div>
+                </div>
+                <!-- English -->
+                <div class="lang-col">
+                    <span class="lang-label">🇬🇧 English</span>
+                    <ol>
+                        <li>Go to the course website.</li>
+                        <li>Enter your 10-digit Student ID.</li>
+                        <li>Enter your Full Name and Major.</li>
+                        <li>Click <strong>"Login"</strong>.</li>
+                    </ol>
+                    <div class="tip"><strong>Note:</strong> For first-time users, an account is automatically created upon login.</div>
+                </div>
+                <!-- Chinese -->
+                <div class="lang-col">
+                    <span class="lang-label">🇨🇳 中文</span>
+                    <ol>
+                        <li>访问课程网站。</li>
+                        <li>输入您的10位学生证号。</li>
+                        <li>输入您的姓名和专业。</li>
+                        <li>点击 <strong>"登录 (Login)"</strong>。</li>
+                    </ol>
+                    <div class="tip"><strong>提示:</strong> 首次登录时，系统将自动为您创建账户。</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="section">
+            <div class="section-title">
+                <h3>2. Quizzes / การทำแบบทดสอบ / 测验</h3>
+            </div>
+            <div class="content-grid">
+                <div class="lang-col">
+                    <span class="lang-label">🇹🇭 ไทย</span>
+                    <ol>
+                        <li>ไปที่เมนู <strong>"แบบทดสอบ (Quizzes)"</strong></li>
+                        <li>เลือกบทเรียนและระดับความยาก</li>
+                        <li>ทำข้อสอบแบบปรนัย (A, B, C, D)</li>
+                        <li>ระบบจะตรวจคะแนนและแสดงเฉลยทันทีเมื่อทำเสร็จ</li>
+                    </ol>
+                </div>
+                <div class="lang-col">
+                    <span class="lang-label">🇬🇧 English</span>
+                    <ol>
+                        <li>Navigate to <strong>"Quizzes"</strong>.</li>
+                        <li>Select the chapter and difficulty level.</li>
+                        <li>Answer the multiple-choice questions.</li>
+                        <li>Your score and correct answers will be displayed immediately.</li>
+                    </ol>
+                </div>
+                <div class="lang-col">
+                    <span class="lang-label">🇨🇳 中文</span>
+                    <ol>
+                        <li>导航至 <strong>"测验 (Quizzes)"</strong>。</li>
+                        <li>选择章节和难度级别。</li>
+                        <li>回答多项选择题。</li>
+                        <li>完成后，系统会立即显示您的分数和正确答案。</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="section">
+            <div class="section-title">
+                <h3>3. Assignments / การส่งรายงานและใบงาน / 提交作业</h3>
+            </div>
+            <div class="content-grid">
+                <div class="lang-col">
+                    <span class="lang-label">🇹🇭 ไทย</span>
+                    <ol>
+                        <li>ไปที่เมนู <strong>"ระบบส่งงาน (Assignments)"</strong></li>
+                        <li>เลือกหัวข้อที่จะส่ง</li>
+                        <li>อัปโหลดไฟล์ <strong>.PDF</strong> เท่านั้น (ไม่เกิน 15MB)</li>
+                        <li>คุณสามารถตรวจสอบคะแนนและคำวิจารณ์ได้ในหน้านี้</li>
+                    </ol>
+                    <div class="warning">ส่งงานก่อนกำหนดเพื่อหลีกเลี่ยงการโดนหักคะแนน</div>
+                </div>
+                <div class="lang-col">
+                    <span class="lang-label">🇬🇧 English</span>
+                    <ol>
+                        <li>Go to <strong>"Assignments"</strong>.</li>
+                        <li>Select the specific assignment topic.</li>
+                        <li>Upload your file in <strong>.PDF format</strong> only (Max 15MB).</li>
+                        <li>You can check your grades and feedback here later.</li>
+                    </ol>
+                    <div class="warning">Submit before the due date to avoid penalties.</div>
+                </div>
+                <div class="lang-col">
+                    <span class="lang-label">🇨🇳 中文</span>
+                    <ol>
+                        <li>进入 <strong>"作业 (Assignments)"</strong>。</li>
+                        <li>选择具体的作业主题。</li>
+                        <li>仅支持上传 <strong>.PDF 格式</strong> 文件 (最大15MB)。</li>
+                        <li>您可以在此页面查看成绩和教师评语。</li>
+                    </ol>
+                    <div class="warning">请在截止日期前提交，以免扣分。</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="section">
+            <div class="section-title">
+                <h3>4. AR/Virtual Labs / ปฏิบัติการจำลอง / 虚拟实验室 (AR)</h3>
+            </div>
+            <div class="content-grid">
+                <div class="lang-col">
+                    <span class="lang-label">🇹🇭 ไทย</span>
+                    <ol>
+                        <li>ไปที่เมนู <strong>"ห้องปฏิบัติการจำลอง (Labs)"</strong></li>
+                        <li>เลือกหัวข้อการทดลองที่ต้องการ</li>
+                        <li>สำหรับการทดลอง AR ระบบจะขออนุญาตใช้งานกล้อง ให้กด <strong>"อนุญาต (Allow)"</strong></li>
+                    </ol>
+                </div>
+                <div class="lang-col">
+                    <span class="lang-label">🇬🇧 English</span>
+                    <ol>
+                        <li>Go to <strong>"Virtual Labs"</strong>.</li>
+                        <li>Select your desired experiment.</li>
+                        <li>For AR experiments, click <strong>"Allow"</strong> when prompted for camera access.</li>
+                    </ol>
+                </div>
+                <div class="lang-col">
+                    <span class="lang-label">🇨🇳 中文</span>
+                    <ol>
+                        <li>进入 <strong>"虚拟实验室 (Labs)"</strong>。</li>
+                        <li>选择您需要的实验项目。</li>
+                        <li>进行 AR 实验时，浏览器会请求摄像头权限，请点击 <strong>"允许 (Allow)"</strong>。</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="section">
+            <div class="section-title">
+                <h3>5. Attendance Check-in / การเช็คชื่อเข้าชั้นเรียน / 课堂签到</h3>
+            </div>
+            <div class="content-grid">
+                <div class="lang-col">
+                    <span class="lang-label">🇹🇭 ไทย</span>
+                    <ol>
+                        <li>ในเวลาเรียน ให้เข้าเว็บ: <strong>aidar.rbru.ac.th/icare/</strong></li>
+                        <li>ล็อกอินและยืนยันตัวตน</li>
+                        <li>เช็คชื่อให้ตรงตามเวลาที่กำหนดเพื่อไม่ให้เสียสิทธิ</li>
+                    </ol>
+                </div>
+                <div class="lang-col">
+                    <span class="lang-label">🇬🇧 English</span>
+                    <ol>
+                        <li>During class, visit: <strong>aidar.rbru.ac.th/icare/</strong></li>
+                        <li>Login and verify your identity.</li>
+                        <li>Check in within the designated time frame.</li>
+                    </ol>
+                </div>
+                <div class="lang-col">
+                    <span class="lang-label">🇨🇳 中文</span>
+                    <ol>
+                        <li>上课期间，访问：<strong>aidar.rbru.ac.th/icare/</strong></li>
+                        <li>登录并验证身份。</li>
+                        <li>请在规定时间内完成签到，以免记为缺勤。</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

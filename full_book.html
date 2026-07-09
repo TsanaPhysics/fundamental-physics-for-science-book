@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<style>
+@page {
+    size: B5;
+    margin: 2.5cm 2cm 2.5cm 2.5cm;
+    @top-center {
+        content: "ฟิสิกส์และปัญญาประดิษฐ์สำหรับจุลชีววิทยา";
+        font-size: 8pt;
+        color: #888;
+        font-family: 'Sarabun', 'Noto Sans Thai', sans-serif;
+    }
+    @bottom-center {
+        content: counter(page);
+        font-size: 9pt;
+        color: #555;
+    }
+}
+
+@page :first {
+    margin: 0;
+    @top-center { content: none; }
+    @bottom-center { content: none; }
+}
+
+body {
+    font-family: 'Sarabun', 'Noto Sans Thai', 'TH Sarabun New', sans-serif;
+    font-size: 14pt;
+    line-height: 2.1;
+    color: #1a1a1a;
+    text-align: justify;
+}
+
+.page-break {
+    page-break-before: always;
+}
+
+/* ===== COVER PAGE ===== */
+.cover-page {
+    page-break-after: always;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2cm;
+}
+
+.cover-decoration-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1.5cm;
+    background: linear-gradient(90deg, #ff9800, #ffc107, #ff9800);
+}
+
+.cover-decoration-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 1.5cm;
+    background: linear-gradient(90deg, #ff9800, #ffc107, #ff9800);
+}
+
+.cover-content {
+    margin-top: 4cm;
+}
+
+.cover-subtitle {
+    font-size: 14pt;
+    letter-spacing: 3px;
+    margin-bottom: 1.5cm;
+    opacity: 0.9;
+}
+
+.cover-title {
+    font-size: 34pt;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 1cm;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.cover-english {
+    font-size: 16pt;
+    font-style: italic;
+    opacity: 0.85;
+    margin-bottom: 2cm;
+}
+
+.cover-line {
+    width: 60%;
+    height: 3px;
+    background: #ffc107;
+    margin: 0 auto 2cm auto;
+}
+
+.cover-desc {
+    font-size: 12pt;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+.cover-year {
+    font-size: 14pt;
+    margin-top: 2cm;
+    opacity: 0.8;
+}
+
+/* ===== TABLE OF CONTENTS ===== */
+.toc-page {
+    page-break-after: always;
+    padding-top: 1cm;
+}
+
+.toc-title {
+    font-size: 24pt;
+    color: #1a237e;
+    text-align: center;
+    margin-bottom: 1.5cm;
+    border-bottom: 3px solid #1a237e;
+    padding-bottom: 0.5cm;
+}
+
+.toc-section {
+    margin-bottom: 0.7cm;
+    padding-bottom: 0.4cm;
+    border-bottom: 1px dotted #ccc;
+}
+
+.toc-chapter {
+    font-size: 10pt;
+    color: #666;
+    margin-bottom: 0.1cm;
+}
+
+.toc-item {
+    font-size: 13pt;
+    color: #1a237e;
+    font-weight: bold;
+}
+
+/* ===== CHAPTER CONTENT ===== */
+.chapter {
+    page-break-after: always;
+}
+
+h1 {
+    font-size: 28pt;
+    color: #1a237e;
+    text-align: center;
+    margin-top: 3cm;
+    margin-bottom: 1.5cm;
+    padding-bottom: 0.5cm;
+    border-bottom: 3px solid #1a237e;
+    page-break-after: avoid;
+    line-height: 1.5;
+}
+
+h2 {
+    font-size: 20pt;
+    color: #283593;
+    margin-top: 2cm;
+    margin-bottom: 1cm;
+    padding-left: 0.4cm;
+    border-left: 5px solid #283593;
+    page-break-after: avoid;
+    line-height: 1.5;
+}
+
+h3 {
+    font-size: 16pt;
+    color: #3949ab;
+    margin-top: 1.5cm;
+    margin-bottom: 0.8cm;
+    page-break-after: avoid;
+    line-height: 1.5;
+}
+
+h4 {
+    font-size: 14pt;
+    color: #5c6bc0;
+    margin-top: 1cm;
+    margin-bottom: 0.5cm;
+    page-break-after: avoid;
+}
+
+p {
+    margin-bottom: 0.7cm;
+    text-indent: 1.2cm;
+    orphans: 3;
+    widows: 3;
+}
+
+li > p {
+    text-indent: 0;
+}
+
+ul, ol {
+    margin-bottom: 0.6cm;
+    padding-left: 1.5cm;
+}
+
+li {
+    margin-bottom: 0.5cm;
+    line-height: 2.0;
+}
+
+strong {
+    color: #1a237e;
+}
+
+em {
+    font-style: italic;
+}
+
+blockquote {
+    background-color: #e8eaf6;
+    border-left: 5px solid #3f51b5;
+    padding: 0.8cm 1cm;
+    margin: 1cm 0;
+    font-style: italic;
+    color: #333;
+    page-break-inside: avoid;
+}
+
+blockquote p {
+    text-indent: 0;
+    margin-bottom: 0.3cm;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1cm 0;
+    font-size: 11pt;
+    page-break-inside: avoid;
+}
+
+th {
+    background-color: #1a237e;
+    color: white;
+    padding: 0.35cm 0.5cm;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #1a237e;
+}
+
+td {
+    padding: 0.3cm 0.5cm;
+    border: 1px solid #ccc;
+    vertical-align: top;
+    line-height: 1.8;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+img {
+    max-width: 75%;
+    height: auto;
+    display: block;
+    margin: 1.2cm auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+code {
+    background-color: #f5f5f5;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 10pt;
+    color: #c62828;
+}
+
+pre {
+    background-color: #263238;
+    color: #eeffff;
+    padding: 0.8cm;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 9pt;
+    line-height: 1.6;
+    page-break-inside: avoid;
+}
+
+pre code {
+    background-color: transparent;
+    color: inherit;
+    padding: 0;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #e0e0e0;
+    margin: 1.5cm 0;
+}
+
+/* Ensure images with captions look good */
+img + em, img + br + em {
+    display: block;
+    text-align: center;
+    font-size: 9pt;
+    color: #666;
+    margin-top: -0.5cm;
+    margin-bottom: 0.8cm;
+}
+</style>
+</head>
+<body>
+
+<div class="cover-page">
+    <div class="cover-decoration-top"></div>
+    <div class="cover-content">
+        <div class="cover-subtitle">ตำราประกอบการเรียนการสอน</div>
+        <div class="cover-title">ฟิสิกส์และปัญญาประดิษฐ์<br>สำหรับจุลชีววิทยา</div>
+        <div class="cover-english">Physics and Artificial Intelligence for Microbiology</div>
+        <div class="cover-line"></div>
+        <div class="cover-desc">
+            หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาจุลชีววิทยา<br>
+            บูรณาการปัญญาประดิษฐ์ (AI) &bull; OBE &bull; STEAM &bull; PBL
+        </div>
+        <div class="cover-year">พ.ศ. 2569</div>
+    </div>
+    <div class="cover-decoration-bottom"></div>
+</div>
+
+<div class="toc-page">
+    <h1 class="toc-title">สารบัญ</h1>
+    <div class="toc-content">
+        <div class="toc-section">
+            <div class="toc-item"><span class="toc-label">คำนำ</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-item"><span class="toc-label">บทนำ: ฟิสิกส์กับจุลชีววิทยา</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 1</div>
+            <div class="toc-item"><span class="toc-label">การวัดและระบบหน่วย</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 2</div>
+            <div class="toc-item"><span class="toc-label">เวกเตอร์</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 3</div>
+            <div class="toc-item"><span class="toc-label">การเคลื่อนที่ของวัตถุ</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 4</div>
+            <div class="toc-item"><span class="toc-label">กฎการเคลื่อนที่ของนิวตัน</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 5</div>
+            <div class="toc-item"><span class="toc-label">โมเมนตัมและการดล</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 6</div>
+            <div class="toc-item"><span class="toc-label">สมดุลกล</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 7</div>
+            <div class="toc-item"><span class="toc-label">งานและพลังงาน</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 8</div>
+            <div class="toc-item"><span class="toc-label">กำลังและเครื่องกลอย่างง่าย</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 9</div>
+            <div class="toc-item"><span class="toc-label">ความร้อนและอุณหพลศาสตร์</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 10</div>
+            <div class="toc-item"><span class="toc-label">ไฟฟ้าสถิตและไฟฟ้ากระแส</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 11</div>
+            <div class="toc-item"><span class="toc-label">ทัศนศาสตร์</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-chapter">บทที่ 12</div>
+            <div class="toc-item"><span class="toc-label">ฟิสิกส์นิวเคลียร์และกัมมันตภาพรังสี</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-item"><span class="toc-label">ภาคผนวก</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-item"><span class="toc-label">อภิธานศัพท์</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-item"><span class="toc-label">บรรณานุกรม</span></div>
+        </div>
+        <div class="toc-section">
+            <div class="toc-item"><span class="toc-label">ดัชนี</span></div>
+        </div>
+    </div>
+</div>
+<div class="page-break"></div>
+<div class="chapter">
+<h1>อภิธานศัพท์ฟิสิกส์สำหรับจุลชีววิทยา (Glossary)</h1>
+<h2>ก</h2>
+<p><strong>กฎการอนุรักษ์พลังงาน (Law of Conservation of Energy):</strong> พลังงานไม่สามารถสร้างขึ้นใหม่หรือทำลายได้ แต่สามารถเปลี่ยนรูปจากรูปแบบหนึ่งไปเป็นอีกรูปแบบหนึ่งได้ พลังงานรวมของระบบปิดจะคงที่เสมอ ในทางจุลชีววิทยา หลักการนี้อธิบายการเปลี่ยนแปลงพลังงานในกระบวนการเมแทบอลิซึม</p>
+<p><strong>กฎการอนุรักษ์โมเมนตัม (Law of Conservation of Momentum):</strong> โมเมนตัมรวมของระบบปิดจะคงที่เมื่อไม่มีแรงภายนอกมากระทำ ใช้อธิบายการชนกันของอนุภาคในระดับจุลภาค</p>
+<p><strong>กฎของคูลอมบ์ (Coulomb&rsquo;s Law):</strong> แรงระหว่างประจุไฟฟ้าสองประจุเป็นสัดส่วนตรงกับผลคูณของขนาดประจุ และเป็นสัดส่วนผกผันกับกำลังสองของระยะห่าง สำคัญในการทำความเข้าใจปฏิสัมพันธ์ระหว่างโมเลกุลที่มีประจุ</p>
+<p><strong>กฎของนิวตัน (Newton&rsquo;s Laws):</strong> กฎการเคลื่อนที่สามข้อที่อธิบายความสัมพันธ์ระหว่างแรงกับการเคลื่อนที่ของวัตถุ เป็นพื้นฐานของกลศาสตร์คลาสสิก</p>
+<p><strong>กฎของโอห์ม (Ohm&rsquo;s Law):</strong> กระแสไฟฟ้าที่ไหลผ่านตัวนำเป็นสัดส่วนตรงกับความต่างศักย์ และเป็นสัดส่วนผกผันกับความต้านทาน (V = IR)</p>
+<p><strong>กฎข้อที่ศูนย์ของอุณหพลศาสตร์ (Zeroth Law of Thermodynamics):</strong> ถ้าวัตถุ A อยู่ในสมดุลความร้อนกับวัตถุ C และวัตถุ B อยู่ในสมดุลความร้อนกับวัตถุ C แล้ว A กับ B ก็อยู่ในสมดุลความร้อนกัน เป็นพื้นฐานของการวัดอุณหภูมิ</p>
+<p><strong>กัมมันตภาพรังสี (Radioactivity):</strong> การสลายตัวของนิวเคลียสที่ไม่เสถียรโดยการปล่อยอนุภาคหรือรังสี ใช้ในเทคนิคสารติดตามกัมมันตรังสีในจุลชีววิทยา</p>
+<p><strong>กำลัง (Power):</strong> อัตราการทำงานหรืออัตราการถ่ายโอนพลังงาน มีหน่วยเป็นวัตต์ (W) กำลัง = งาน/เวลา</p>
+<p><strong>การเคลื่อนที่แบบบราวเนียน (Brownian Motion):</strong> การเคลื่อนที่แบบสุ่มของอนุภาคขนาดเล็กที่แขวนลอยในของเหลวหรือก๊าซ เกิดจากการชนกับโมเลกุลของตัวกลาง สำคัญในการศึกษาพฤติกรรมของอนุภาคขนาดนาโนและจุลินทรีย์</p>
+<p><strong>การเคลื่อนที่แบบโพรเจกไทล์ (Projectile Motion):</strong> การเคลื่อนที่ของวัตถุภายใต้แรงโน้มถ่วงเพียงอย่างเดียว โดยมีความเร็วต้นในแนวราบ</p>
+<p><strong>การเคลื่อนที่แบบวงกลม (Circular Motion):</strong> การเคลื่อนที่ของวัตถุตามเส้นทางวงกลม ต้องมีแรงสู่ศูนย์กลางกระทำตลอดเวลา เป็นหลักการของเครื่องปั่นเหวี่ยง</p>
+<p><strong>การแผ่รังสี (Radiation):</strong> การถ่ายโอนพลังงานผ่านคลื่นแม่เหล็กไฟฟ้าหรืออนุภาค ไม่ต้องอาศัยตัวกลาง</p>
+<p><strong>การนำความร้อน (Thermal Conduction):</strong> การถ่ายโอนความร้อนผ่านวัสดุโดยการสั่นของอนุภาค จากบริเวณที่มีอุณหภูมิสูงไปยังบริเวณที่มีอุณหภูมิต่ำ</p>
+<p><strong>การพาความร้อน (Convection):</strong> การถ่ายโอนความร้อนโดยการเคลื่อนที่ของของไหล สำคัญในการออกแบบตู้บ่มเพาะเชื้อ</p>
+<p><strong>การหักเหของแสง (Refraction):</strong> การเปลี่ยนทิศทางของแสงเมื่อเดินทางผ่านตัวกลางที่มีดัชนีหักเหต่างกัน เป็นหลักการพื้นฐานของเลนส์ในกล้องจุลทรรศน์</p>
+<p><strong>การสะท้อนของแสง (Reflection):</strong> การเปลี่ยนทิศทางของแสงเมื่อกระทบพื้นผิว มุมตกกระทบเท่ากับมุมสะท้อน</p>
+<h2>ข</h2>
+<p><strong>ขนาดเชิงสเกลาร์ (Scalar):</strong> ปริมาณทางฟิสิกส์ที่มีเฉพาะขนาด ไม่มีทิศทาง เช่น มวล อุณหภูมิ พลังงาน</p>
+<h2>ค</h2>
+<p><strong>ความเร็ว (Velocity):</strong> อัตราการเปลี่ยนแปลงตำแหน่งของวัตถุ เป็นปริมาณเวกเตอร์ที่มีทั้งขนาดและทิศทาง</p>
+<p><strong>ความเร่ง (Acceleration):</strong> อัตราการเปลี่ยนแปลงความเร็วของวัตถุ มีหน่วยเป็น m/s²</p>
+<p><strong>ความจุความร้อนจำเพาะ (Specific Heat Capacity):</strong> ปริมาณความร้อนที่ต้องใช้ในการเพิ่มอุณหภูมิของสาร 1 กิโลกรัม ขึ้น 1 องศาเซลเซียส น้ำมีค่าความจุความร้อนจำเพาะสูง (4,186 J/kg·K) ซึ่งสำคัญต่อสิ่งมีชีวิต</p>
+<p><strong>ความดัน (Pressure):</strong> แรงต่อหน่วยพื้นที่ มีหน่วยเป็นปาสกาล (Pa) ความดันออสโมติกเป็นปัจจัยสำคัญที่ส่งผลต่อจุลินทรีย์</p>
+<p><strong>ความต้านทานไฟฟ้า (Electrical Resistance):</strong> สมบัติของวัสดุที่ต้านการไหลของกระแสไฟฟ้า มีหน่วยเป็นโอห์ม (Ω)</p>
+<p><strong>ความต่างศักย์ (Potential Difference/Voltage):</strong> ความแตกต่างของพลังงานศักย์ไฟฟ้าต่อหน่วยประจุระหว่างสองจุด มีหน่วยเป็นโวลต์ (V)</p>
+<p><strong>ความยาวคลื่น (Wavelength):</strong> ระยะทางระหว่างจุดที่สอดคล้องกันสองจุดที่อยู่ติดกันบนคลื่น ความยาวคลื่นของแสงกำหนดขีดจำกัดความละเอียดของกล้องจุลทรรศน์</p>
+<p><strong>ความร้อนแฝง (Latent Heat):</strong> พลังงานที่จำเป็นสำหรับการเปลี่ยนสถานะของสาร โดยไม่มีการเปลี่ยนแปลงอุณหภูมิ สำคัญในกระบวนการนึ่งฆ่าเชื้อ</p>
+<p><strong>คลื่นแม่เหล็กไฟฟ้า (Electromagnetic Wave):</strong> คลื่นที่ประกอบด้วยสนามไฟฟ้าและสนามแม่เหล็กที่สั่นตั้งฉากกัน เดินทางด้วยความเร็วแสง ครอบคลุมตั้งแต่คลื่นวิทยุจนถึงรังสีแกมมา</p>
+<h2>จ</h2>
+<p><strong>จุดศูนย์ถ่วง (Center of Gravity):</strong> จุดที่น้ำหนักรวมของวัตถุกระทำ ถ้าวัตถุถูกรองรับที่จุดนี้ วัตถุจะอยู่ในสมดุล</p>
+<h2>ด</h2>
+<p><strong>ดัชนีหักเห (Refractive Index):</strong> อัตราส่วนของความเร็วแสงในสุญญากาศต่อความเร็วแสงในตัวกลาง กำหนดคุณสมบัติของเลนส์ในกล้องจุลทรรศน์</p>
+<h2>ท</h2>
+<p><strong>ทอร์ก (Torque):</strong> โมเมนต์ของแรง คือผลคูณของแรงกับระยะทางตั้งฉากจากจุดหมุน ทำให้เกิดการหมุน</p>
+<h2>น</h2>
+<p><strong>นิวตัน (Newton, N):</strong> หน่วยของแรงในระบบ SI เท่ากับแรงที่ทำให้มวล 1 กิโลกรัมมีความเร่ง 1 m/s²</p>
+<p><strong>นิวเคลียส (Nucleus):</strong> ส่วนกลางของอะตอมที่ประกอบด้วยโปรตอนและนิวตรอน มีขนาดเล็กมากเมื่อเทียบกับอะตอม</p>
+<h2>บ</h2>
+<p><strong>แบตเตอรี่ (Battery):</strong> อุปกรณ์ที่แปลงพลังงานเคมีเป็นพลังงานไฟฟ้า ให้ความต่างศักย์คงที่</p>
+<h2>ป</h2>
+<p><strong>ประจุไฟฟ้า (Electric Charge):</strong> สมบัติพื้นฐานของสสารที่ทำให้เกิดแรงทางไฟฟ้า มีสองชนิดคือประจุบวกและประจุลบ</p>
+<p><strong>ปริมาณเวกเตอร์ (Vector Quantity):</strong> ปริมาณทางฟิสิกส์ที่มีทั้งขนาดและทิศทาง เช่น แรง ความเร็ว ความเร่ง</p>
+<h2>พ</h2>
+<p><strong>พลังงานจลน์ (Kinetic Energy):</strong> พลังงานที่เกิดจากการเคลื่อนที่ของวัตถุ KE = ½mv²</p>
+<p><strong>พลังงานศักย์ (Potential Energy):</strong> พลังงานที่สะสมอยู่ในวัตถุเนื่องจากตำแหน่งหรือสภาพของวัตถุ</p>
+<h2>ฟ</h2>
+<p><strong>แฟลเจลลา (Flagella):</strong> โครงสร้างคล้ายเส้นด้ายที่ยื่นออกจากเซลล์แบคทีเรีย ใช้ในการเคลื่อนที่ การหมุนของแฟลเจลลาเป็นตัวอย่างของมอเตอร์โมเลกุลที่อาศัยหลักการทางฟิสิกส์</p>
+<h2>ม</h2>
+<p><strong>มวล (Mass):</strong> ปริมาณสสารในวัตถุ มีหน่วยเป็นกิโลกรัม (kg) เป็นปริมาณสเกลาร์</p>
+<p><strong>โมเมนตัม (Momentum):</strong> ผลคูณของมวลกับความเร็ว p = mv เป็นปริมาณเวกเตอร์</p>
+<h2>ร</h2>
+<p><strong>รังสีแกมมา (Gamma Ray):</strong> รังสีแม่เหล็กไฟฟ้าที่มีพลังงานสูงมาก ปล่อยออกมาจากนิวเคลียสที่ไม่เสถียร ใช้ในการฆ่าเชื้อจุลินทรีย์</p>
+<p><strong>รังสีอัลฟา (Alpha Radiation):</strong> อนุภาคที่ประกอบด้วยโปรตอน 2 ตัวและนิวตรอน 2 ตัว ปล่อยออกมาจากนิวเคลียสที่ไม่เสถียร มีอำนาจทะลุทะลวงต่ำ</p>
+<p><strong>รังสีเบตา (Beta Radiation):</strong> อิเล็กตรอนหรือโพซิตรอนที่ปล่อยออกมาจากนิวเคลียส มีอำนาจทะลุทะลวงปานกลาง</p>
+<p><strong>ระบบ SI (Système International d&rsquo;Unités):</strong> ระบบหน่วยวัดสากลที่ใช้ในวิทยาศาสตร์ ประกอบด้วยหน่วยฐาน 7 หน่วย</p>
+<h2>ว</h2>
+<p><strong>วัตต์ (Watt, W):</strong> หน่วยของกำลังในระบบ SI เท่ากับ 1 จูลต่อวินาที</p>
+<h2>ส</h2>
+<p><strong>สนามไฟฟ้า (Electric Field):</strong> บริเวณรอบประจุไฟฟ้าที่ประจุอื่นจะรู้สึกถึงแรง มีทิศทางจากประจุบวกไปยังประจุลบ</p>
+<p><strong>สมดุล (Equilibrium):</strong> สภาวะที่แรงลัพธ์และทอร์กลัพธ์ที่กระทำต่อวัตถุเท่ากับศูนย์ วัตถุจะอยู่นิ่งหรือเคลื่อนที่ด้วยความเร็วคงที่</p>
+<p><strong>สเปกตรัมแม่เหล็กไฟฟ้า (Electromagnetic Spectrum):</strong> ช่วงทั้งหมดของคลื่นแม่เหล็กไฟฟ้า ตั้งแต่คลื่นวิทยุ ไมโครเวฟ อินฟราเรด แสงที่มองเห็นได้ อัลตราไวโอเลต รังสีเอกซ์ จนถึงรังสีแกมมา</p>
+<h2>อ</h2>
+<p><strong>อุณหภูมิ (Temperature):</strong> ปริมาณที่บ่งบอกระดับความร้อนของวัตถุ สัมพันธ์กับพลังงานจลน์เฉลี่ยของอนุภาคในวัตถุ</p>
+<p><strong>อัตราเร็ว (Speed):</strong> ขนาดของความเร็ว เป็นปริมาณสเกลาร์ มีหน่วยเป็น m/s</p>
+<p><strong>เอนโทรปี (Entropy):</strong> ปริมาณที่วัดความไม่เป็นระเบียบของระบบ ตามกฎข้อที่สองของอุณหพลศาสตร์ เอนโทรปีของระบบปิดมีแนวโน้มเพิ่มขึ้นเสมอ สำคัญในการทำความเข้าใจทิศทางของปฏิกิริยาทางชีวเคมี</p>
+<h2>ฮ</h2>
+<p><strong>ครึ่งชีวิต (Half-life):</strong> เวลาที่ใช้ในการสลายตัวของสารกัมมันตรังสีจนเหลือครึ่งหนึ่งของปริมาณเดิม ใช้ในการเลือกสารติดตามกัมมันตรังสีที่เหมาะสมในการทดลอง</p>
+<hr />
+<h2>ค่าคงที่ทางฟิสิกส์ที่สำคัญ</h2>
+<table>
+<thead>
+<tr>
+<th>ค่าคงที่</th>
+<th style="text-align: center;">สัญลักษณ์</th>
+<th>ค่า</th>
+<th>หน่วย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ความเร็วแสงในสุญญากาศ</td>
+<td style="text-align: center;">c</td>
+<td>3.00 × 10⁸</td>
+<td>m/s</td>
+</tr>
+<tr>
+<td>ค่าคงที่โน้มถ่วงสากล</td>
+<td style="text-align: center;">G</td>
+<td>6.674 × 10⁻¹¹</td>
+<td>N·m²/kg²</td>
+</tr>
+<tr>
+<td>ค่าคงที่ของคูลอมบ์</td>
+<td style="text-align: center;">k</td>
+<td>8.99 × 10⁹</td>
+<td>N·m²/C²</td>
+</tr>
+<tr>
+<td>ประจุอิเล็กตรอน</td>
+<td style="text-align: center;">e</td>
+<td>1.602 × 10⁻¹⁹</td>
+<td>C</td>
+</tr>
+<tr>
+<td>มวลอิเล็กตรอน</td>
+<td style="text-align: center;">mₑ</td>
+<td>9.109 × 10⁻³¹</td>
+<td>kg</td>
+</tr>
+<tr>
+<td>มวลโปรตอน</td>
+<td style="text-align: center;">mₚ</td>
+<td>1.673 × 10⁻²⁷</td>
+<td>kg</td>
+</tr>
+<tr>
+<td>ค่าคงที่ของโบลต์ซมันน์</td>
+<td style="text-align: center;">kB</td>
+<td>1.381 × 10⁻²³</td>
+<td>J/K</td>
+</tr>
+<tr>
+<td>ค่าคงที่ของอาโวกาโดร</td>
+<td style="text-align: center;">NA</td>
+<td>6.022 × 10²³</td>
+<td>mol⁻¹</td>
+</tr>
+<tr>
+<td>ค่าคงที่แก๊สสากล</td>
+<td style="text-align: center;">R</td>
+<td>8.314</td>
+<td>J/(mol·K)</td>
+</tr>
+<tr>
+<td>ค่าคงที่ของพลังค์</td>
+<td style="text-align: center;">h</td>
+<td>6.626 × 10⁻³⁴</td>
+<td>J·s</td>
+</tr>
+<tr>
+<td>ความเร่งเนื่องจากแรงโน้มถ่วง</td>
+<td style="text-align: center;">g</td>
+<td>9.81</td>
+<td>m/s²</td>
+</tr>
+<tr>
+<td>ค่าสภาพยอมของสุญญากาศ</td>
+<td style="text-align: center;">ε₀</td>
+<td>8.854 × 10⁻¹²</td>
+<td>C²/(N·m²)</td>
+</tr>
+</tbody>
+</table>
+<h2>หน่วย SI พื้นฐาน</h2>
+<table>
+<thead>
+<tr>
+<th>ปริมาณ</th>
+<th>หน่วย</th>
+<th style="text-align: center;">สัญลักษณ์</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ความยาว</td>
+<td>เมตร</td>
+<td style="text-align: center;">m</td>
+</tr>
+<tr>
+<td>มวล</td>
+<td>กิโลกรัม</td>
+<td style="text-align: center;">kg</td>
+</tr>
+<tr>
+<td>เวลา</td>
+<td>วินาที</td>
+<td style="text-align: center;">s</td>
+</tr>
+<tr>
+<td>กระแสไฟฟ้า</td>
+<td>แอมแปร์</td>
+<td style="text-align: center;">A</td>
+</tr>
+<tr>
+<td>อุณหภูมิ</td>
+<td>เคลวิน</td>
+<td style="text-align: center;">K</td>
+</tr>
+<tr>
+<td>ปริมาณสาร</td>
+<td>โมล</td>
+<td style="text-align: center;">mol</td>
+</tr>
+<tr>
+<td>ความเข้มของการส่องสว่าง</td>
+<td>แคนเดลา</td>
+<td style="text-align: center;">cd</td>
+</tr>
+</tbody>
+</table>
+<h2>คำนำหน้าหน่วย SI ที่ใช้บ่อย</h2>
+<table>
+<thead>
+<tr>
+<th>คำนำหน้า</th>
+<th style="text-align: center;">สัญลักษณ์</th>
+<th>ตัวคูณ</th>
+<th>ตัวอย่างการใช้</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>เทรา (tera)</td>
+<td style="text-align: center;">T</td>
+<td>10¹²</td>
+<td>THz (ความถี่อินฟราเรด)</td>
+</tr>
+<tr>
+<td>กิกะ (giga)</td>
+<td style="text-align: center;">G</td>
+<td>10⁹</td>
+<td>GHz (ไมโครเวฟ)</td>
+</tr>
+<tr>
+<td>เมกะ (mega)</td>
+<td style="text-align: center;">M</td>
+<td>10⁶</td>
+<td>MHz (คลื่นวิทยุ)</td>
+</tr>
+<tr>
+<td>กิโล (kilo)</td>
+<td style="text-align: center;">k</td>
+<td>10³</td>
+<td>kg (มวล)</td>
+</tr>
+<tr>
+<td>เซนติ (centi)</td>
+<td style="text-align: center;">c</td>
+<td>10⁻²</td>
+<td>cm (ความยาว)</td>
+</tr>
+<tr>
+<td>มิลลิ (milli)</td>
+<td style="text-align: center;">m</td>
+<td>10⁻³</td>
+<td>mL (ปริมาตร)</td>
+</tr>
+<tr>
+<td>ไมโคร (micro)</td>
+<td style="text-align: center;">μ</td>
+<td>10⁻⁶</td>
+<td>μm (ขนาดแบคทีเรีย)</td>
+</tr>
+<tr>
+<td>นาโน (nano)</td>
+<td style="text-align: center;">n</td>
+<td>10⁻⁹</td>
+<td>nm (ความยาวคลื่นแสง)</td>
+</tr>
+<tr>
+<td>พิโค (pico)</td>
+<td style="text-align: center;">p</td>
+<td>10⁻¹²</td>
+<td>pm (ขนาดอะตอม)</td>
+</tr>
+<tr>
+<td>เฟมโต (femto)</td>
+<td style="text-align: center;">f</td>
+<td>10⁻¹⁵</td>
+<td>fm (ขนาดนิวเคลียส)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+</div>
+<div class="page-break"></div>
+<div class="chapter">
+<h1>บรรณานุกรม (References)</h1>
+<h2>ตำราฟิสิกส์</h2>
+<p>Halliday, D., Resnick, R., &amp; Walker, J. (2021). <em>Fundamentals of Physics</em> (12th ed.). John Wiley &amp; Sons.</p>
+<p>Serway, R. A., &amp; Jewett, J. W. (2019). <em>Physics for Scientists and Engineers with Modern Physics</em> (10th ed.). Cengage Learning.</p>
+<p>Giancoli, D. C. (2021). <em>Physics: Principles with Applications</em> (8th ed.). Pearson.</p>
+<p>Young, H. D., &amp; Freedman, R. A. (2020). <em>University Physics with Modern Physics</em> (15th ed.). Pearson.</p>
+<p>Tipler, P. A., &amp; Mosca, G. (2008). <em>Physics for Scientists and Engineers</em> (6th ed.). W. H. Freeman.</p>
+<p>Knight, R. D. (2017). <em>Physics for Scientists and Engineers: A Strategic Approach</em> (4th ed.). Pearson.</p>
+<p>Cutnell, J. D., &amp; Johnson, K. W. (2018). <em>Physics</em> (11th ed.). John Wiley &amp; Sons.</p>
+<h2>ตำราชีวฟิสิกส์และฟิสิกส์ชีวภาพ</h2>
+<p>Cotterill, R. (2002). <em>Biophysics: An Introduction</em>. John Wiley &amp; Sons.</p>
+<p>Glaser, R. (2012). <em>Biophysics: An Introduction</em> (2nd ed.). Springer.</p>
+<p>Nelson, P. (2014). <em>Biological Physics: Energy, Information, Life</em> (Updated ed.). W. H. Freeman.</p>
+<p>Hobbie, R. K., &amp; Roth, B. J. (2015). <em>Intermediate Physics for Medicine and Biology</em> (5th ed.). Springer.</p>
+<p>Tuszynski, J. A., &amp; Kurzynski, M. (2003). <em>Introduction to Molecular Biophysics</em>. CRC Press.</p>
+<h2>ตำราจุลชีววิทยา</h2>
+<p>Madigan, M. T., Bender, K. S., Buckley, D. H., Sattley, W. M., &amp; Stahl, D. A. (2022). <em>Brock Biology of Microorganisms</em> (16th ed.). Pearson.</p>
+<p>Tortora, G. J., Funke, B. R., &amp; Case, C. L. (2021). <em>Microbiology: An Introduction</em> (13th ed.). Pearson.</p>
+<p>Prescott, L. M., Harley, J. P., &amp; Klein, D. A. (2020). <em>Prescott&rsquo;s Microbiology</em> (11th ed.). McGraw-Hill.</p>
+<p>Willey, J. M., Sherwood, L., &amp; Woolverton, C. J. (2020). <em>Prescott&rsquo;s Microbiology</em> (11th ed.). McGraw-Hill Education.</p>
+<h2>ปัญญาประดิษฐ์และการเรียนรู้ของเครื่อง</h2>
+<p>Russell, S., &amp; Norvig, P. (2021). <em>Artificial Intelligence: A Modern Approach</em> (4th ed.). Pearson.</p>
+<p>Goodfellow, I., Bengio, Y., &amp; Courville, A. (2016). <em>Deep Learning</em>. MIT Press.</p>
+<p>Géron, A. (2022). <em>Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow</em> (3rd ed.). O&rsquo;Reilly Media.</p>
+<p>Jumper, J., Evans, R., Pritzel, A., et al. (2021). Highly accurate protein structure prediction with AlphaFold. <em>Nature</em>, 596(7873), 583-589.</p>
+<p>Greener, J. G., Kandathil, S. M., Moffat, L., &amp; Jones, D. T. (2022). A guide to machine learning for biologists. <em>Nature Reviews Molecular Cell Biology</em>, 23(1), 40-55.</p>
+<h2>การจัดการเรียนรู้</h2>
+<p>Spady, W. G. (1994). <em>Outcome-Based Education: Critical Issues and Answers</em>. American Association of School Administrators.</p>
+<p>Yakman, G. (2008). STEAM Education: An overview of creating a model of integrative education. <em>Pupils&rsquo; Attitudes Towards Technology (PATT-19) Conference</em>, Salt Lake City, Utah.</p>
+<p>Barrows, H. S. (1996). Problem-based learning in medicine and beyond: A brief overview. <em>New Directions for Teaching and Learning</em>, 68, 3-12.</p>
+<p>Hmelo-Silver, C. E. (2004). Problem-based learning: What and how do students learn? <em>Educational Psychology Review</em>, 16(3), 235-266.</p>
+<h2>เอกสารวิจัยที่เกี่ยวข้อง</h2>
+<p>Berg, H. C. (2004). <em>E. coli in Motion</em>. Springer.</p>
+<p>Purcell, E. M. (1977). Life at low Reynolds number. <em>American Journal of Physics</em>, 45(1), 3-11.</p>
+<p>Phillips, R., Kondev, J., Theriot, J., &amp; Garcia, H. (2012). <em>Physical Biology of the Cell</em> (2nd ed.). Garland Science.</p>
+<p>Bialek, W. (2012). <em>Biophysics: Searching for Principles</em>. Princeton University Press.</p>
+<p>Howard, J. (2001). <em>Mechanics of Motor Proteins and the Cytoskeleton</em>. Sinauer Associates.</p>
+<p>Leake, M. C. (2013). <em>Single-Molecule Cellular Biophysics</em>. Cambridge University Press.</p>
+<h2>แหล่งข้อมูลออนไลน์</h2>
+<p>NIST (National Institute of Standards and Technology). (2019). <em>The International System of Units (SI)</em> (NIST Special Publication 330). สืบค้นจาก https://www.nist.gov/pml/owm/metric-si/si-units</p>
+<p>PhET Interactive Simulations. University of Colorado Boulder. สืบค้นจาก https://phet.colorado.edu/</p>
+<p>Khan Academy. Physics courses. สืบค้นจาก https://www.khanacademy.org/science/physics</p>
+<p>MIT OpenCourseWare. Physics courses. สืบค้นจาก https://ocw.mit.edu/courses/physics/</p>
+<hr />
+</div>
+
+</body>
+</html>

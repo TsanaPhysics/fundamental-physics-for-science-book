@@ -1,0 +1,1285 @@
+This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2024) (preloaded format=xelatex 2025.2.2)  18 APR 2026 15:33
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**chapter12.tex
+(./chapter12.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-02-20>
+! Undefined control sequence.
+l.1 \chapter
+            {ฟิสิกส์นิวเคลียร์และปัญญาประดิษฐ์ (Nuclear Physics and AI)}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \chapter{ฟ
+              ิสิกส์นิวเคลียร์และปัญญาประดิษฐ์ (Nuclear Physics and AI)}
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no ฟ ("E1F) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ญ ("E0D) in font nullfont!
+Missing character: There is no ญ ("E0D) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ษ ("E29) in font nullfont!
+Missing character: There is no ฐ ("E10) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no ( ("28) in font nullfont!
+Missing character: There is no N ("4E) in font nullfont!
+Missing character: There is no u ("75) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no l ("6C) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no P ("50) in font nullfont!
+Missing character: There is no h ("68) in font nullfont!
+Missing character: There is no y ("79) in font nullfont!
+Missing character: There is no s ("73) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no s ("73) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no n ("6E) in font nullfont!
+Missing character: There is no d ("64) in font nullfont!
+Missing character: There is no A ("41) in font nullfont!
+Missing character: There is no I ("49) in font nullfont!
+Missing character: There is no ) ("29) in font nullfont!
+! Undefined control sequence.
+l.2 \xrlink
+           {sim12_decay.php}{Isotope Decay}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no s ("73) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no m ("6D) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+! Missing $ inserted.
+<inserted text> 
+                $
+l.2 \xrlink{sim12_
+                  decay.php}{Isotope Decay}
+I've inserted a begin-math/end-math symbol since I think
+you left one out. Proceed, with fingers crossed.
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 2.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 2.
+! Extra }, or forgotten $.
+l.2 \xrlink{sim12_decay.php}
+                            {Isotope Decay}
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+! Missing $ inserted.
+<inserted text> 
+                $
+l.3 
+    
+I've inserted a begin-math/end-math symbol since I think
+you left one out. Proceed, with fingers crossed.
+
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 1--3
+[]
+ []
+
+
+Overfull \hbox (103.74544pt too wide) in paragraph at lines 1--3
+[]\OML/cmm/m/it/10 ecay:php[]$ 
+ []
+
+
+! LaTeX Error: Environment figure undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 \begin{figure}
+                  [h]
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 \begin{figure}[
+                   h]
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no [ ("5B) in font nullfont!
+Missing character: There is no h ("68) in font nullfont!
+Missing character: There is no ] ("5D) in font nullfont!
+! Undefined control sequence.
+l.6     \includegraphics
+                        [width=0.8\textwidth]{ch12/cover.png}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ ("5B) in font nullfont!
+Missing character: There is no w ("77) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no d ("64) in font nullfont!
+Missing character: There is no t ("74) in font nullfont!
+Missing character: There is no h ("68) in font nullfont!
+Missing character: There is no = ("3D) in font nullfont!
+Missing character: There is no 0 ("30) in font nullfont!
+Missing character: There is no . ("2E) in font nullfont!
+Missing character: There is no 8 ("38) in font nullfont!
+! Missing number, treated as zero.
+<to be read again> 
+                   ]
+l.6     \includegraphics[width=0.8\textwidth]
+                                             {ch12/cover.png}
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+! Illegal unit of measure (pt inserted).
+<to be read again> 
+                   ]
+l.6     \includegraphics[width=0.8\textwidth]
+                                             {ch12/cover.png}
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+Missing character: There is no ] ("5D) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no h ("68) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+Missing character: There is no / ("2F) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no o ("6F) in font nullfont!
+Missing character: There is no v ("76) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no . ("2E) in font nullfont!
+Missing character: There is no p ("70) in font nullfont!
+Missing character: There is no n ("6E) in font nullfont!
+Missing character: There is no g ("67) in font nullfont!
+
+! LaTeX Error: \caption outside float.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.7     \caption
+                {การจัดการความปลอดภัยทางรังสีด้วยระบบ AI Tracking แจ้งเตือนอ...
+
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ภ ("E20) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no A ("41) in font nullfont!
+Missing character: There is no I ("49) in font nullfont!
+Missing character: There is no T ("54) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no k ("6B) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no n ("6E) in font nullfont!
+Missing character: There is no g ("67) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ื ("E37) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ฉ ("E09) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+
+! LaTeX Error: \begin{document} ended by \end{figure}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.8 \end{figure}
+                
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 4--9
+[]
+ []
+
+! Undefined control sequence.
+l.10 \section
+             {กัมมันตภาพรังสีและการสลายตัว}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 \section{ก
+               ัมมันตภาพรังสีและการสลายตัว}
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ภ ("E20) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no พ ("E1E) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+! Undefined control sequence.
+l.11 \parencite
+               {krane1987nuclear} นิวเคลียสที่ไม่เสถียรจะสลายตัวโดยคัดปล่อยร...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no k ("6B) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no n ("6E) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 9 ("39) in font nullfont!
+Missing character: There is no 8 ("38) in font nullfont!
+Missing character: There is no 7 ("37) in font nullfont!
+Missing character: There is no n ("6E) in font nullfont!
+Missing character: There is no u ("75) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no l ("6C) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no ไ ("E44) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ถ ("E16) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no โ ("E42) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ( ("28) in font nullfont!
+Missing character: There is no ) ("29) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ึ ("E36) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ( ("28) in font nullfont!
+Missing character: There is no ) ("29) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ็ ("E47) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ำ ("E33) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ญ ("E0D) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ำ ("E33) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ณ ("E13) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ณ ("E13) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ห ("E2B) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ื ("E37) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ู ("E39) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 10--12
+[]
+ []
+
+
+Overfull \hbox (27.23973pt too wide) in paragraph at lines 10--12
+\OML/cmm/m/it/10 ^^K; ^^L; ^^M$
+ []
+
+
+Overfull \hbox (18.41324pt too wide) in paragraph at lines 10--12
+\OML/cmm/m/it/10 T[]$
+ []
+
+! Undefined control sequence.
+l.13 \section
+             {การประยุกต์ใช้ในเทคโนโลยีจุลชีววิทยา}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 \section{ก
+               ารประยุกต์ใช้ในเทคโนโลยีจุลชีววิทยา}
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ุ ("E38) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no โ ("E42) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no โ ("E42) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ุ ("E38) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+! Undefined control sequence.
+l.14 \parencite
+               {hershey1952} การใช้ไอโซโทปรังสีเป็นตัวติดตาม (Tracer) มีส่วน...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no h ("68) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no s ("73) in font nullfont!
+Missing character: There is no h ("68) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no y ("79) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 9 ("39) in font nullfont!
+Missing character: There is no 5 ("35) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no ไ ("E44) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no โ ("E42) in font nullfont!
+Missing character: There is no ซ ("E0B) in font nullfont!
+Missing character: There is no โ ("E42) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ็ ("E47) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ( ("28) in font nullfont!
+Missing character: There is no T ("54) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no ) ("29) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ำ ("E33) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ญ ("E0D) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no พ ("E1E) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+! Undefined control sequence.
+l.14 ...ีส่วนสำคัญในการค้นพบทางชีววิทยา \parencite
+                                                  {zagorski2014sterilization...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no z ("7A) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no g ("67) in font nullfont!
+Missing character: There is no o ("6F) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no s ("73) in font nullfont!
+Missing character: There is no k ("6B) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+Missing character: There is no 0 ("30) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 4 ("34) in font nullfont!
+Missing character: There is no s ("73) in font nullfont!
+Missing character: There is no t ("74) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no l ("6C) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no z ("7A) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no t ("74) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no o ("6F) in font nullfont!
+Missing character: There is no n ("6E) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ฉ ("E09) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ฆ ("E06) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ื ("E37) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ุ ("E38) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ุ ("E38) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ณ ("E13) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no พ ("E1E) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no ผ ("E1C) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ภ ("E20) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ณ ("E13) in font nullfont!
+Missing character: There is no ฑ ("E11) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ห ("E2B) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no C ("43) in font nullfont!
+Missing character: There is no o ("6F) in font nullfont!
+Missing character: There is no l ("6C) in font nullfont!
+Missing character: There is no d ("64) in font nullfont!
+Missing character: There is no S ("53) in font nullfont!
+Missing character: There is no t ("74) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no l ("6C) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no z ("7A) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no t ("74) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no o ("6F) in font nullfont!
+Missing character: There is no n ("6E) in font nullfont!
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 13--15
+[]
+ []
+
+! Undefined control sequence.
+l.16 \section
+             {ความปลอดภัยและบทบาทของ AI}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.16 \section{ค
+               วามปลอดภัยและบทบาทของ AI}
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ภ ("E20) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ข ("E02) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no A ("41) in font nullfont!
+Missing character: There is no I ("49) in font nullfont!
+! Undefined control sequence.
+l.17 \parencite
+               {iaea2018safety, icrp2007} การจัดการรังสีต้องยึดหลัก ALARA AI...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+Missing character: There is no 0 ("30) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 8 ("38) in font nullfont!
+Missing character: There is no s ("73) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no f ("66) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no t ("74) in font nullfont!
+Missing character: There is no y ("79) in font nullfont!
+Missing character: There is no , ("2C) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no p ("70) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+Missing character: There is no 0 ("30) in font nullfont!
+Missing character: There is no 0 ("30) in font nullfont!
+Missing character: There is no 7 ("37) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ึ ("E36) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ห ("E2B) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no A ("41) in font nullfont!
+Missing character: There is no L ("4C) in font nullfont!
+Missing character: There is no A ("41) in font nullfont!
+Missing character: There is no R ("52) in font nullfont!
+Missing character: There is no A ("41) in font nullfont!
+Missing character: There is no A ("41) in font nullfont!
+Missing character: There is no I ("49) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ณ ("E13) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ไ ("E44) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ื ("E37) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ื ("E37) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no พ ("E1E) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+! Undefined control sequence.
+l.17 ...ม์และแจ้งเตือนเมื่อพบความเสี่ยง \parencite
+                                                  {esteva2019healthcare}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no s ("73) in font nullfont!
+Missing character: There is no t ("74) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no v ("76) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+Missing character: There is no 0 ("30) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 9 ("39) in font nullfont!
+Missing character: There is no h ("68) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no l ("6C) in font nullfont!
+Missing character: There is no t ("74) in font nullfont!
+Missing character: There is no h ("68) in font nullfont!
+Missing character: There is no c ("63) in font nullfont!
+Missing character: There is no a ("61) in font nullfont!
+Missing character: There is no r ("72) in font nullfont!
+Missing character: There is no e ("65) in font nullfont!
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 16--18
+[]
+ []
+
+! Undefined control sequence.
+l.19 \section
+             {แบบฝึกหัดท้ายบท}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.19 \section{แ
+               บบฝึกหัดท้ายบท}
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no ฝ ("E1D) in font nullfont!
+Missing character: There is no ึ ("E36) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ห ("E2B) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+
+! LaTeX Error: Environment exercisebox undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.20 \begin{exercisebox}
+                        {นิวเคลียร์และความปลอดภัย}
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ์ ("E4C) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ภ ("E20) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 19--21
+[] 
+ []
+
+Missing character: There is no ฟ ("E1F) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ฟ ("E1F) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no - ("2D) in font nullfont!
+Missing character: There is no 3 ("33) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ึ ("E36) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 4 ("34) in font nullfont!
+Missing character: There is no . ("2E) in font nullfont!
+Missing character: There is no 3 ("33) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ห ("E2B) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ณ ("E13) in font nullfont!
+Missing character: There is no 1 ("31) in font nullfont!
+Missing character: There is no 0 ("30) in font nullfont!
+Missing character: There is no 0 ("30) in font nullfont!
+Missing character: There is no m ("6D) in font nullfont!
+Missing character: There is no C ("43) in font nullfont!
+Missing character: There is no i ("69) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ื ("E37) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ผ ("E1C) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ไ ("E44) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no 4 ("34) in font nullfont!
+Missing character: There is no 2 ("32) in font nullfont!
+Missing character: There is no . ("2E) in font nullfont!
+Missing character: There is no 9 ("39) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ห ("E2B) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ื ("E37) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ณ ("E13) in font nullfont!
+Missing character: There is no เ ("E40) in font nullfont!
+Missing character: There is no ท ("E17) in font nullfont!
+Missing character: There is no ่ ("E48) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ? ("3F) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ผ ("E1C) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ผ ("E1C) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ก ("E01) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no ส ("E2A) in font nullfont!
+Missing character: There is no ี ("E35) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no น ("E19) in font nullfont!
+Missing character: There is no ห ("E2B) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ง ("E07) in font nullfont!
+Missing character: There is no แ ("E41) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no ็ ("E47) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no โ ("E42) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ใ ("E43) in font nullfont!
+Missing character: There is no ช ("E0A) in font nullfont!
+Missing character: There is no ้ ("E49) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no บ ("E1A) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ต ("E15) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ค ("E04) in font nullfont!
+Missing character: There is no ว ("E27) in font nullfont!
+Missing character: There is no า ("E32) in font nullfont!
+Missing character: There is no ม ("E21) in font nullfont!
+Missing character: There is no ป ("E1B) in font nullfont!
+Missing character: There is no ล ("E25) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ด ("E14) in font nullfont!
+Missing character: There is no ภ ("E20) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no อ ("E2D) in font nullfont!
+Missing character: There is no ั ("E31) in font nullfont!
+Missing character: There is no จ ("E08) in font nullfont!
+Missing character: There is no ฉ ("E09) in font nullfont!
+Missing character: There is no ร ("E23) in font nullfont!
+Missing character: There is no ิ ("E34) in font nullfont!
+Missing character: There is no ย ("E22) in font nullfont!
+Missing character: There is no ะ ("E30) in font nullfont!
+
+! LaTeX Error: \begin{document} ended by \end{exercisebox}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.25 \end{exercisebox}
+                      
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+)
+! Emergency stop.
+<*> chapter12.tex
+                 
+*** (job aborted, no legal \end found)
+
+ 
+Here is how much of TeX's memory you used:
+ 27 strings out of 474773
+ 556 string characters out of 5757725
+ 1917839 words of memory out of 5000000
+ 22281 multiletter control sequences out of 15000+600000
+ 558069 words of font info for 36 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 18i,2n,22p,243b,84s stack positions out of 10000i,1000n,20000p,200000b,200000s
+No pages of output.

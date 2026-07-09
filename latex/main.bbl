@@ -1,0 +1,2531 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{atkins2014}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=768c9606afd59ac272ce600d425a08c7}{%
+           family={Atkins},
+           familyi={A\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab4997ea324e1792ed411dcbb966682f}{%
+           family={Paula},
+           familyi={P\bibinitperiod},
+           given={Julio},
+           giveni={J\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {W. H. Freeman}%
+      }
+      \strng{namehash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{fullhash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{fullhashraw}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{bibnamehash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{authorbibnamehash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{authornamehash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{authorfullhash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{authorfullhashraw}{f9de333f5c92c3e65220840285bcd6b9}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{10}
+      \field{title}{Physical Chemistry: Thermodynamics, Structure, and Change}
+      \field{year}{2014}
+      \true{nocite}
+    \endentry
+    \entry{boeker2011environmental}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d1d8e1c2adec37d821f62b4cb16eac4a}{%
+           family={Boeker},
+           familyi={B\bibinitperiod},
+           given={Egbert},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1133cae4c4c546843b61a5b344de1c16}{%
+           family={Grondelle},
+           familyi={G\bibinitperiod},
+           given={Rienk},
+           giveni={R\bibinitperiod},
+           givenun=0,
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{fullhash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{fullhashraw}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{bibnamehash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{authorbibnamehash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{authornamehash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{authorfullhash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{authorfullhashraw}{4b97a5748bda2fd591f44783581bdbf3}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{title}{Environmental Physics}
+      \field{year}{2011}
+      \true{nocite}
+    \endentry
+    \entry{boyer1997atp}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=21fc46af552985c4bfecc7d272e844f3}{%
+           family={Boyer},
+           familyi={B\bibinitperiod},
+           given={P.\bibnamedelimi D.},
+           giveni={P\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{fullhash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{fullhashraw}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{bibnamehash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{authorbibnamehash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{authornamehash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{authorfullhash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{authorfullhashraw}{21fc46af552985c4bfecc7d272e844f3}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Biochemistry}
+      \field{title}{The ATP synthase - a splendid molecular machine}
+      \field{volume}{66}
+      \field{year}{1997}
+      \true{nocite}
+      \field{pages}{717\bibrangedash 749}
+      \range{pages}{33}
+    \endentry
+    \entry{cole2008auc}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5adf5af40f28c00dfb9433c4d1a7fc0e}{%
+           family={Cole},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{fullhash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{fullhashraw}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{bibnamehash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{authorbibnamehash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{authornamehash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{authorfullhash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{authorfullhashraw}{1a3e5e16ccf67e170342699c8db9033f}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Methods in Cell Biology}
+      \field{title}{Analytical ultracentrifugation: sedimentation velocity and equilibrium}
+      \field{volume}{84}
+      \field{year}{2008}
+      \true{nocite}
+      \field{pages}{143\bibrangedash 179}
+      \range{pages}{37}
+    \endentry
+    \entry{cotterill2002}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b848b25481c3f3a63ff29cd4bbbfe2ae}{%
+           family={Cotterill},
+           familyi={C\bibinitperiod},
+           given={Rodney},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{fullhash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{fullhashraw}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{bibnamehash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{authorbibnamehash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{authornamehash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{authorfullhash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{authorfullhashraw}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Biophysics: An Introduction}
+      \field{year}{2002}
+      \true{nocite}
+    \endentry
+    \entry{esteva2019healthcare}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5243abb0865221bf8daee169b621b075}{%
+           family={Esteva},
+           familyi={E\bibinitperiod},
+           given={Andre},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{fullhash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{fullhashraw}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{bibnamehash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{authorbibnamehash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{authornamehash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{authorfullhash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{authorfullhashraw}{8996a2e2d5273de74158f688db6d25f7}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Medicine}
+      \field{number}{1}
+      \field{title}{A guide to deep learning in healthcare}
+      \field{volume}{25}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{24\bibrangedash 29}
+      \range{pages}{6}
+    \endentry
+    \entry{figura2007food}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=48102ae83db952844d3c9af167c5ab49}{%
+           family={Figura},
+           familyi={F\bibinitperiod},
+           given={Ludger\bibnamedelima O.},
+           giveni={L\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b99073279b0b374704b83b94f7c7704}{%
+           family={Teixeira},
+           familyi={T\bibinitperiod},
+           given={Arthur\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{fullhash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{fullhashraw}{23726b6ffb44a0e584532c07999ae844}
+      \strng{bibnamehash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{authorbibnamehash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{authornamehash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{authorfullhash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{authorfullhashraw}{23726b6ffb44a0e584532c07999ae844}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Food Physics: Physical Properties - Measurement and Applications}
+      \field{year}{2007}
+      \true{nocite}
+    \endentry
+    \entry{greener2022}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=935e0cf182834fc0d80b356b540072a9}{%
+           family={Greener},
+           familyi={G\bibinitperiod},
+           given={Joe\bibnamedelima G.},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{fullhash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{fullhashraw}{335057bb85815b4b56460ecc5bc12441}
+      \strng{bibnamehash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{authorbibnamehash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{authornamehash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{authorfullhash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{authorfullhashraw}{335057bb85815b4b56460ecc5bc12441}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Reviews Molecular Cell Biology}
+      \field{number}{1}
+      \field{title}{A guide to machine learning for biologists}
+      \field{volume}{23}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{40\bibrangedash 55}
+      \range{pages}{16}
+    \endentry
+    \entry{grier2003}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2287c9de77251cabc9b523adea2f4b88}{%
+           family={Grier},
+           familyi={G\bibinitperiod},
+           given={D.\bibnamedelimi G.},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{fullhash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{fullhashraw}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{bibnamehash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{authorbibnamehash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{authornamehash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{authorfullhash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{authorfullhashraw}{2287c9de77251cabc9b523adea2f4b88}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{6950}
+      \field{title}{A revolution in optical manipulation}
+      \field{volume}{424}
+      \field{year}{2003}
+      \true{nocite}
+      \field{pages}{810\bibrangedash 816}
+      \range{pages}{7}
+    \endentry
+    \entry{halliday2021}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9d9a6552821ea504ab1a5c767dddff92}{%
+           family={Halliday},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8967f5a0664f741b0ef2530a47e698fa}{%
+           family={Resnick},
+           familyi={R\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aa8304879d8f7d99c7c4570759b948e2}{%
+           family={Walker},
+           familyi={W\bibinitperiod},
+           given={Jearl},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{f6f98a542bf7cb3b8c4a7c380ec744f2}
+      \strng{fullhash}{3978689396696961b0bd612b55ccf075}
+      \strng{fullhashraw}{3978689396696961b0bd612b55ccf075}
+      \strng{bibnamehash}{3978689396696961b0bd612b55ccf075}
+      \strng{authorbibnamehash}{3978689396696961b0bd612b55ccf075}
+      \strng{authornamehash}{f6f98a542bf7cb3b8c4a7c380ec744f2}
+      \strng{authorfullhash}{3978689396696961b0bd612b55ccf075}
+      \strng{authorfullhashraw}{3978689396696961b0bd612b55ccf075}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{12}
+      \field{title}{Fundamentals of Physics}
+      \field{year}{2021}
+      \true{nocite}
+    \endentry
+    \entry{hecht2017optics}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9a6efa2d012e3aaa08e4b6a8cf6a8b4c}{%
+           family={Hecht},
+           familyi={H\bibinitperiod},
+           given={Eugene},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson}%
+      }
+      \strng{namehash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{fullhash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{fullhashraw}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{bibnamehash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{authorbibnamehash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{authornamehash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{authorfullhash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{authorfullhashraw}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{5}
+      \field{title}{Optics}
+      \field{year}{2017}
+      \true{nocite}
+    \endentry
+    \entry{hershey1952}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a3a1efeee613f6eff7354c0a0bbbf2e7}{%
+           family={Hershey},
+           familyi={H\bibinitperiod},
+           given={A.\bibnamedelimi D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c80b3cbda8f922c6d08f4f827061e3fa}{%
+           family={Chase},
+           familyi={C\bibinitperiod},
+           given={Martha},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{fullhash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{fullhashraw}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{bibnamehash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{authorbibnamehash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{authornamehash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{authorfullhash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{authorfullhashraw}{ad67e0128d6d4b1c56957853075ad459}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of General Physiology}
+      \field{number}{1}
+      \field{title}{Independent functions of viral protein and nucleic acid in growth of bacteriophage}
+      \field{volume}{36}
+      \field{year}{1952}
+      \true{nocite}
+      \field{pages}{39\bibrangedash 56}
+      \range{pages}{18}
+    \endentry
+    \entry{iaea2018safety}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=43bef79daf6be7eeabe93c7a1f418288}{%
+           family={IAEA},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Atomic Energy Agency}%
+      }
+      \strng{namehash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{fullhash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{fullhashraw}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{bibnamehash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{authorbibnamehash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{authornamehash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{authorfullhash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{authorfullhashraw}{43bef79daf6be7eeabe93c7a1f418288}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{Safety Standards Series No. GSR Part 3}
+      \field{title}{Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards}
+      \field{year}{2018}
+      \true{nocite}
+    \endentry
+    \entry{icrp2007}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e4cc9f997d1a2e544ac92945faf6ea48}{%
+           family={ICRP},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Commission on Radiological Protection}%
+      }
+      \strng{namehash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{fullhash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{fullhashraw}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{bibnamehash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{authorbibnamehash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{authornamehash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{authorfullhash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{authorfullhashraw}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{ICRP Publication 103}
+      \field{title}{The 2007 Recommendations of the International Commission on Radiological Protection}
+      \field{year}{2007}
+      \true{nocite}
+    \endentry
+    \entry{jumper2021}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=10a7a824028a842a17d901b4ec09993d}{%
+           family={Jumper},
+           familyi={J\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{fullhash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{fullhashraw}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{bibnamehash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{authorbibnamehash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{authornamehash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{authorfullhash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{authorfullhashraw}{385b84ff9ec134408fea9aeba42f4525}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{7873}
+      \field{title}{Highly accurate protein structure prediction with AlphaFold}
+      \field{volume}{596}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{583\bibrangedash 589}
+      \range{pages}{7}
+    \endentry
+    \entry{karplus2002md}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=22033627ea9e44cf135cd78218bcfb8c}{%
+           family={Karplus},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e3178a9be4585bcf2c9079dc74408e63}{%
+           family={McCammon},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{fullhash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{fullhashraw}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{bibnamehash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{authorbibnamehash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{authornamehash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{authorfullhash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{authorfullhashraw}{ec48028a53737a94fdfac5a71e779c78}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Structural Biology}
+      \field{number}{9}
+      \field{title}{Molecular dynamics simulations of biomolecules}
+      \field{volume}{9}
+      \field{year}{2002}
+      \true{nocite}
+      \field{pages}{646\bibrangedash 652}
+      \range{pages}{7}
+    \endentry
+    \entry{krane1987nuclear}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=64da2dfacb552fdff861e21b3e047ea6}{%
+           family={Krane},
+           familyi={K\bibinitperiod},
+           given={Kenneth\bibnamedelima S.},
+           giveni={K\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{fullhash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{fullhashraw}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{bibnamehash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{authorbibnamehash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{authornamehash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{authorfullhash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{authorfullhashraw}{64da2dfacb552fdff861e21b3e047ea6}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Introductory Nuclear Physics}
+      \field{year}{1987}
+      \true{nocite}
+    \endentry
+    \entry{luo2022iot}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8e5e7d22e5fbcb53cb046f5199bbbeb1}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b43baa442e95d644833265799c08ee8d}
+      \strng{fullhash}{b43baa442e95d644833265799c08ee8d}
+      \strng{fullhashraw}{b43baa442e95d644833265799c08ee8d}
+      \strng{bibnamehash}{b43baa442e95d644833265799c08ee8d}
+      \strng{authorbibnamehash}{b43baa442e95d644833265799c08ee8d}
+      \strng{authornamehash}{b43baa442e95d644833265799c08ee8d}
+      \strng{authorfullhash}{b43baa442e95d644833265799c08ee8d}
+      \strng{authorfullhashraw}{b43baa442e95d644833265799c08ee8d}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Laboratory Automation}
+      \field{title}{Internet of Things (IoT) in the laboratory: A review of recent developments and challenges}
+      \field{year}{2022}
+      \true{nocite}
+    \endentry
+    \entry{mcgee2004food}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d96fb75fa4bf7d3bef7428f04ab865d4}{%
+           family={McGee},
+           familyi={M\bibinitperiod},
+           given={Harold},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Scribner}%
+      }
+      \strng{namehash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{fullhash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{fullhashraw}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{bibnamehash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{authorbibnamehash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{authornamehash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{authorfullhash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{authorfullhashraw}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{On Food and Cooking: The Science and Lore of the Kitchen}
+      \field{year}{2004}
+      \true{nocite}
+    \endentry
+    \entry{meijering2012}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bfe8d6cdd9efe2d22e41d4849b39f6a0}{%
+           family={Meijering},
+           familyi={M\bibinitperiod},
+           given={Erik},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{fullhash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{fullhashraw}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{bibnamehash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{authorbibnamehash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{authornamehash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{authorfullhash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{authorfullhashraw}{d732114c3e1836ba1f34ee9594aa723f}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Methods in Enzymology}
+      \field{title}{Methods for cell and particle tracking}
+      \field{volume}{504}
+      \field{year}{2012}
+      \true{nocite}
+      \field{pages}{183\bibrangedash 200}
+      \range{pages}{18}
+    \endentry
+    \entry{mettler2012nuclear}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bfcd61c9af1853237d3089b7a1e30805}{%
+           family={Mettler},
+           familyi={M\bibinitperiod},
+           given={F.\bibnamedelimi A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f4f07a5d857fdb47cb3c76daf06b06b}{%
+           family={Guiberteau},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier Health Sciences}%
+      }
+      \strng{namehash}{5307b303f0953d943f188adfd081afa4}
+      \strng{fullhash}{5307b303f0953d943f188adfd081afa4}
+      \strng{fullhashraw}{5307b303f0953d943f188adfd081afa4}
+      \strng{bibnamehash}{5307b303f0953d943f188adfd081afa4}
+      \strng{authorbibnamehash}{5307b303f0953d943f188adfd081afa4}
+      \strng{authornamehash}{5307b303f0953d943f188adfd081afa4}
+      \strng{authorfullhash}{5307b303f0953d943f188adfd081afa4}
+      \strng{authorfullhashraw}{5307b303f0953d943f188adfd081afa4}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Essentials of Nuclear Medicine Imaging}
+      \field{year}{2012}
+      \true{nocite}
+    \endentry
+    \entry{moffitt2008}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e83fb6765c8b1faca8ca7128855f19f2}{%
+           family={Moffitt},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{fullhash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{fullhashraw}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{bibnamehash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{authorbibnamehash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{authornamehash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{authorfullhash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{authorfullhashraw}{b8d19514db3d4b6985a27fcf1697577f}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Biochemistry}
+      \field{title}{Recent advances in optical tweezers}
+      \field{volume}{77}
+      \field{year}{2008}
+      \true{nocite}
+      \field{pages}{205\bibrangedash 228}
+      \range{pages}{24}
+    \endentry
+    \entry{morton2008physical}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eaced6e0afa0811921135a6c67f923d3}{%
+           family={Morton},
+           familyi={M\bibinitperiod},
+           given={W.\bibnamedelimi E.},
+           giveni={W\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=93e88333f1db66952ad83edef8a27f80}{%
+           family={Hearle},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi S.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Woodhead Publishing}%
+      }
+      \strng{namehash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{fullhash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{fullhashraw}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{bibnamehash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{authorbibnamehash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{authornamehash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{authorfullhash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{authorfullhashraw}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{4}
+      \field{title}{Physical Properties of Textile Fibres}
+      \field{year}{2008}
+      \true{nocite}
+    \endentry
+    \entry{nelson2020biological}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=863383fd24e83eff57a68dc09a7d4fce}{%
+           family={Nelson},
+           familyi={N\bibinitperiod},
+           given={Philip},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Chiliagon Science}%
+      }
+      \strng{namehash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{fullhash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{fullhashraw}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{bibnamehash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{authorbibnamehash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{authornamehash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{authorfullhash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{authorfullhashraw}{863383fd24e83eff57a68dc09a7d4fce}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Student}
+      \field{title}{Biological Physics: Energy, Information, Life}
+      \field{year}{2020}
+      \true{nocite}
+    \endentry
+    \entry{nist2019si}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a44b6b00e5eebd7494e1fd00658685e2}{%
+           family={NIST},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhashraw}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{bibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorbibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authornamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhashraw}{a44b6b00e5eebd7494e1fd00658685e2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{NIST Special Publication 330}
+      \field{title}{The International System of Units (SI)}
+      \field{year}{2019}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.nist.gov/pml/owm/metric-si/si-units
+      \endverb
+      \verb{url}
+      \verb https://www.nist.gov/pml/owm/metric-si/si-units
+      \endverb
+    \endentry
+    \entry{nogales2015cryoem}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9c741f5c56ad0dbb496f3c5aba33d3d2}{%
+           family={Nogales},
+           familyi={N\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e8439382b2d10dd094afb5c6f6be8e01}{%
+           family={Scheres},
+           familyi={S\bibinitperiod},
+           given={S.\bibnamedelimi H.},
+           giveni={S\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{fullhash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{fullhashraw}{30d9832656e3e606b98a156f8d74c017}
+      \strng{bibnamehash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{authorbibnamehash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{authornamehash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{authorfullhash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{authorfullhashraw}{30d9832656e3e606b98a156f8d74c017}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Molecular Cell}
+      \field{number}{4}
+      \field{title}{Cryo-EM: A unique tool for the visualization of macromolecular complexity}
+      \field{volume}{58}
+      \field{year}{2015}
+      \true{nocite}
+      \field{pages}{677\bibrangedash 689}
+      \range{pages}{13}
+    \endentry
+    \entry{noji1997rotation}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=711a2122485c7f1e677e412e9002d027}{%
+           family={Noji},
+           familyi={N\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{fullhash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{fullhashraw}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{bibnamehash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{authorbibnamehash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{authornamehash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{authorfullhash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{authorfullhashraw}{05deb99a2caee4d3c5f362df4e79a288}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{6622}
+      \field{title}{Direct observation of the rotation of F1-ATPase}
+      \field{volume}{386}
+      \field{year}{1997}
+      \true{nocite}
+      \field{pages}{299\bibrangedash 302}
+      \range{pages}{4}
+    \endentry
+    \entry{openstax2021microbiology}{book}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=7b52f230701155d20a174bb993ee581b}{%
+           family={Parker},
+           familyi={P\bibinitperiod},
+           given={Nina},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4fe499ca17b65720713704a8faa6bf26}{%
+           family={Schneegurt},
+           familyi={S\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92b9cc66a9359eaa76a9fb16d97a6b49}{%
+           family={Tu},
+           familyi={T\bibinitperiod},
+           given={Anh-Hue\bibnamedelima Thi},
+           giveni={A\bibinithyphendelim H\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5a2573030a036614a114b999dd8532d2}{%
+           family={Lister},
+           familyi={L\bibinitperiod},
+           given={Philip},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1a230e085ff3523469ada50d603eaf24}{%
+           family={Forster},
+           familyi={F\bibinitperiod},
+           given={Brian\bibnamedelima M.},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {OpenStax, Rice University}%
+      }
+      \strng{namehash}{9126875ec7aa7fe27bddf0481c9a391c}
+      \strng{fullhash}{e43c473df3de4a17562796b390283777}
+      \strng{fullhashraw}{e43c473df3de4a17562796b390283777}
+      \strng{bibnamehash}{e43c473df3de4a17562796b390283777}
+      \strng{authorbibnamehash}{e43c473df3de4a17562796b390283777}
+      \strng{authornamehash}{9126875ec7aa7fe27bddf0481c9a391c}
+      \strng{authorfullhash}{e43c473df3de4a17562796b390283777}
+      \strng{authorfullhashraw}{e43c473df3de4a17562796b390283777}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Microbiology}
+      \field{year}{2021}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://openstax.org/details/books/microbiology
+      \endverb
+      \verb{url}
+      \verb https://openstax.org/details/books/microbiology
+      \endverb
+    \endentry
+    \entry{phillips2012}{book}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db7f39acd822484a5ceba469cc4e3b88}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Rob},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Garland Science}%
+      }
+      \strng{namehash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{fullhash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{fullhashraw}{d832efb041ee3f673101a773a940ec4e}
+      \strng{bibnamehash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{authorbibnamehash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{authornamehash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{authorfullhash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{authorfullhashraw}{d832efb041ee3f673101a773a940ec4e}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{Physical Biology of the Cell}
+      \field{year}{2012}
+      \true{nocite}
+    \endentry
+    \entry{purcell1977}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6c864a5d1f1695b310d2cab6b3a8dd37}{%
+           family={Purcell},
+           familyi={P\bibinitperiod},
+           given={E.\bibnamedelimi M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{fullhash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{fullhashraw}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{bibnamehash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{authorbibnamehash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{authornamehash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{authorfullhash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{authorfullhashraw}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Journal of Physics}
+      \field{number}{1}
+      \field{title}{Life at low Reynolds number}
+      \field{volume}{45}
+      \field{year}{1977}
+      \true{nocite}
+      \field{pages}{3\bibrangedash 11}
+      \range{pages}{9}
+    \endentry
+    \entry{sbalzarini2005}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2b5d35cffc62a1f408a2144cf56d4c84}{%
+           family={Sbalzarini},
+           familyi={S\bibinitperiod},
+           given={I.\bibnamedelimi F.},
+           giveni={I\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9cdc018daaa0bde3fb08bd157c9837f5}{%
+           family={Koumoutsakos},
+           familyi={K\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{fullhash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{fullhashraw}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{bibnamehash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{authorbibnamehash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{authornamehash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{authorfullhash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{authorfullhashraw}{071eb4deab84a1366ae60a9eefaac9d1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Structural Biology}
+      \field{number}{2}
+      \field{title}{Feature point tracking and trajectory analysis for video imaging in cell biology}
+      \field{volume}{151}
+      \field{year}{2005}
+      \true{nocite}
+      \field{pages}{182\bibrangedash 195}
+      \range{pages}{14}
+    \endentry
+    \entry{serway2019}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=72329d3aad3446186cd98b6bb63ab1d9}{%
+           family={Serway},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a8b707c4ccf27ea4fbdff39ceac46fc7}{%
+           family={Jewett},
+           familyi={J\bibinitperiod},
+           given={J.\bibnamedelimi W.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cengage Learning}%
+      }
+      \strng{namehash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{fullhash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{fullhashraw}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{bibnamehash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{authorbibnamehash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{authornamehash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{authorfullhash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{authorfullhashraw}{fb98ae6d968faa32ef51f78191fe393f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{10}
+      \field{title}{Physics for Scientists and Engineers with Modern Physics}
+      \field{year}{2019}
+      \true{nocite}
+    \endentry
+    \entry{tinevez2017trackmate}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ad9222bbd52d3ab796c3a2138b327c12}{%
+           family={Tinevez},
+           familyi={T\bibinitperiod},
+           given={J.\bibnamedelimi Y.},
+           giveni={J\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{fullhash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{fullhashraw}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{bibnamehash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{authorbibnamehash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{authornamehash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{authorfullhash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{authorfullhashraw}{28bef9ec856c4adcba8d529f513efdb9}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Methods}
+      \field{title}{TrackMate: An open and extensible platform for single-particle tracking}
+      \field{volume}{115}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{80\bibrangedash 90}
+      \range{pages}{11}
+    \endentry
+    \entry{young2020}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cdcb55db9d535bec955f5911f1ac4e59}{%
+           family={Young},
+           familyi={Y\bibinitperiod},
+           given={Hugh\bibnamedelima D.},
+           giveni={H\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=073003dafd6f7a0d40236b25403e4573}{%
+           family={Freedman},
+           familyi={F\bibinitperiod},
+           given={Roger\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson}%
+      }
+      \strng{namehash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{fullhash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{fullhashraw}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{bibnamehash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{authorbibnamehash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{authornamehash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{authorfullhash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{authorfullhashraw}{f41741dd065bae8cbcbaeee29424c299}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{15}
+      \field{title}{University Physics with Modern Physics}
+      \field{year}{2020}
+      \true{nocite}
+    \endentry
+    \entry{zagorski2014sterilization}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e2ec3f938d806f906304436be5d1d20e}{%
+           family={Zagorski},
+           familyi={Z\bibinitperiod},
+           given={Z.\bibnamedelimi P.},
+           giveni={Z\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{fullhash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{fullhashraw}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{bibnamehash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{authorbibnamehash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{authornamehash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{authorfullhash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{authorfullhashraw}{e2ec3f938d806f906304436be5d1d20e}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nukleonika}
+      \field{number}{1}
+      \field{title}{Radiation sterilization of medical devices}
+      \field{volume}{59}
+      \field{year}{2014}
+      \true{nocite}
+      \field{pages}{3\bibrangedash 9}
+      \range{pages}{7}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{atkins2014}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=768c9606afd59ac272ce600d425a08c7}{%
+           family={Atkins},
+           familyi={A\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab4997ea324e1792ed411dcbb966682f}{%
+           family={Paula},
+           familyi={P\bibinitperiod},
+           given={Julio},
+           giveni={J\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {W. H. Freeman}%
+      }
+      \strng{namehash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{fullhash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{fullhashraw}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{bibnamehash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{authorbibnamehash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{authornamehash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{authorfullhash}{f9de333f5c92c3e65220840285bcd6b9}
+      \strng{authorfullhashraw}{f9de333f5c92c3e65220840285bcd6b9}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{10}
+      \field{title}{Physical Chemistry: Thermodynamics, Structure, and Change}
+      \field{year}{2014}
+      \true{nocite}
+    \endentry
+    \entry{boeker2011environmental}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d1d8e1c2adec37d821f62b4cb16eac4a}{%
+           family={Boeker},
+           familyi={B\bibinitperiod},
+           given={Egbert},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1133cae4c4c546843b61a5b344de1c16}{%
+           family={Grondelle},
+           familyi={G\bibinitperiod},
+           given={Rienk},
+           giveni={R\bibinitperiod},
+           givenun=0,
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{fullhash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{fullhashraw}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{bibnamehash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{authorbibnamehash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{authornamehash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{authorfullhash}{4b97a5748bda2fd591f44783581bdbf3}
+      \strng{authorfullhashraw}{4b97a5748bda2fd591f44783581bdbf3}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{title}{Environmental Physics}
+      \field{year}{2011}
+      \true{nocite}
+    \endentry
+    \entry{boyer1997atp}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=21fc46af552985c4bfecc7d272e844f3}{%
+           family={Boyer},
+           familyi={B\bibinitperiod},
+           given={P.\bibnamedelimi D.},
+           giveni={P\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{fullhash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{fullhashraw}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{bibnamehash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{authorbibnamehash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{authornamehash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{authorfullhash}{21fc46af552985c4bfecc7d272e844f3}
+      \strng{authorfullhashraw}{21fc46af552985c4bfecc7d272e844f3}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Biochemistry}
+      \field{title}{The ATP synthase - a splendid molecular machine}
+      \field{volume}{66}
+      \field{year}{1997}
+      \true{nocite}
+      \field{pages}{717\bibrangedash 749}
+      \range{pages}{33}
+    \endentry
+    \entry{cole2008auc}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5adf5af40f28c00dfb9433c4d1a7fc0e}{%
+           family={Cole},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{fullhash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{fullhashraw}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{bibnamehash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{authorbibnamehash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{authornamehash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{authorfullhash}{1a3e5e16ccf67e170342699c8db9033f}
+      \strng{authorfullhashraw}{1a3e5e16ccf67e170342699c8db9033f}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Methods in Cell Biology}
+      \field{title}{Analytical ultracentrifugation: sedimentation velocity and equilibrium}
+      \field{volume}{84}
+      \field{year}{2008}
+      \true{nocite}
+      \field{pages}{143\bibrangedash 179}
+      \range{pages}{37}
+    \endentry
+    \entry{cotterill2002}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b848b25481c3f3a63ff29cd4bbbfe2ae}{%
+           family={Cotterill},
+           familyi={C\bibinitperiod},
+           given={Rodney},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{fullhash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{fullhashraw}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{bibnamehash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{authorbibnamehash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{authornamehash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{authorfullhash}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \strng{authorfullhashraw}{b848b25481c3f3a63ff29cd4bbbfe2ae}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Biophysics: An Introduction}
+      \field{year}{2002}
+      \true{nocite}
+    \endentry
+    \entry{esteva2019healthcare}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5243abb0865221bf8daee169b621b075}{%
+           family={Esteva},
+           familyi={E\bibinitperiod},
+           given={Andre},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{fullhash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{fullhashraw}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{bibnamehash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{authorbibnamehash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{authornamehash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{authorfullhash}{8996a2e2d5273de74158f688db6d25f7}
+      \strng{authorfullhashraw}{8996a2e2d5273de74158f688db6d25f7}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Medicine}
+      \field{number}{1}
+      \field{title}{A guide to deep learning in healthcare}
+      \field{volume}{25}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{24\bibrangedash 29}
+      \range{pages}{6}
+    \endentry
+    \entry{figura2007food}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=48102ae83db952844d3c9af167c5ab49}{%
+           family={Figura},
+           familyi={F\bibinitperiod},
+           given={Ludger\bibnamedelima O.},
+           giveni={L\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b99073279b0b374704b83b94f7c7704}{%
+           family={Teixeira},
+           familyi={T\bibinitperiod},
+           given={Arthur\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{fullhash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{fullhashraw}{23726b6ffb44a0e584532c07999ae844}
+      \strng{bibnamehash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{authorbibnamehash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{authornamehash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{authorfullhash}{23726b6ffb44a0e584532c07999ae844}
+      \strng{authorfullhashraw}{23726b6ffb44a0e584532c07999ae844}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Food Physics: Physical Properties - Measurement and Applications}
+      \field{year}{2007}
+      \true{nocite}
+    \endentry
+    \entry{greener2022}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=935e0cf182834fc0d80b356b540072a9}{%
+           family={Greener},
+           familyi={G\bibinitperiod},
+           given={Joe\bibnamedelima G.},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{fullhash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{fullhashraw}{335057bb85815b4b56460ecc5bc12441}
+      \strng{bibnamehash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{authorbibnamehash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{authornamehash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{authorfullhash}{335057bb85815b4b56460ecc5bc12441}
+      \strng{authorfullhashraw}{335057bb85815b4b56460ecc5bc12441}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Reviews Molecular Cell Biology}
+      \field{number}{1}
+      \field{title}{A guide to machine learning for biologists}
+      \field{volume}{23}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{40\bibrangedash 55}
+      \range{pages}{16}
+    \endentry
+    \entry{grier2003}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2287c9de77251cabc9b523adea2f4b88}{%
+           family={Grier},
+           familyi={G\bibinitperiod},
+           given={D.\bibnamedelimi G.},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{fullhash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{fullhashraw}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{bibnamehash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{authorbibnamehash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{authornamehash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{authorfullhash}{2287c9de77251cabc9b523adea2f4b88}
+      \strng{authorfullhashraw}{2287c9de77251cabc9b523adea2f4b88}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{6950}
+      \field{title}{A revolution in optical manipulation}
+      \field{volume}{424}
+      \field{year}{2003}
+      \true{nocite}
+      \field{pages}{810\bibrangedash 816}
+      \range{pages}{7}
+    \endentry
+    \entry{halliday2021}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9d9a6552821ea504ab1a5c767dddff92}{%
+           family={Halliday},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8967f5a0664f741b0ef2530a47e698fa}{%
+           family={Resnick},
+           familyi={R\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aa8304879d8f7d99c7c4570759b948e2}{%
+           family={Walker},
+           familyi={W\bibinitperiod},
+           given={Jearl},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{f6f98a542bf7cb3b8c4a7c380ec744f2}
+      \strng{fullhash}{3978689396696961b0bd612b55ccf075}
+      \strng{fullhashraw}{3978689396696961b0bd612b55ccf075}
+      \strng{bibnamehash}{3978689396696961b0bd612b55ccf075}
+      \strng{authorbibnamehash}{3978689396696961b0bd612b55ccf075}
+      \strng{authornamehash}{f6f98a542bf7cb3b8c4a7c380ec744f2}
+      \strng{authorfullhash}{3978689396696961b0bd612b55ccf075}
+      \strng{authorfullhashraw}{3978689396696961b0bd612b55ccf075}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{12}
+      \field{title}{Fundamentals of Physics}
+      \field{year}{2021}
+      \true{nocite}
+    \endentry
+    \entry{hecht2017optics}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9a6efa2d012e3aaa08e4b6a8cf6a8b4c}{%
+           family={Hecht},
+           familyi={H\bibinitperiod},
+           given={Eugene},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson}%
+      }
+      \strng{namehash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{fullhash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{fullhashraw}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{bibnamehash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{authorbibnamehash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{authornamehash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{authorfullhash}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \strng{authorfullhashraw}{9a6efa2d012e3aaa08e4b6a8cf6a8b4c}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{5}
+      \field{title}{Optics}
+      \field{year}{2017}
+      \true{nocite}
+    \endentry
+    \entry{hershey1952}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a3a1efeee613f6eff7354c0a0bbbf2e7}{%
+           family={Hershey},
+           familyi={H\bibinitperiod},
+           given={A.\bibnamedelimi D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c80b3cbda8f922c6d08f4f827061e3fa}{%
+           family={Chase},
+           familyi={C\bibinitperiod},
+           given={Martha},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{fullhash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{fullhashraw}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{bibnamehash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{authorbibnamehash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{authornamehash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{authorfullhash}{ad67e0128d6d4b1c56957853075ad459}
+      \strng{authorfullhashraw}{ad67e0128d6d4b1c56957853075ad459}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of General Physiology}
+      \field{number}{1}
+      \field{title}{Independent functions of viral protein and nucleic acid in growth of bacteriophage}
+      \field{volume}{36}
+      \field{year}{1952}
+      \true{nocite}
+      \field{pages}{39\bibrangedash 56}
+      \range{pages}{18}
+    \endentry
+    \entry{iaea2018safety}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=43bef79daf6be7eeabe93c7a1f418288}{%
+           family={IAEA},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Atomic Energy Agency}%
+      }
+      \strng{namehash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{fullhash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{fullhashraw}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{bibnamehash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{authorbibnamehash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{authornamehash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{authorfullhash}{43bef79daf6be7eeabe93c7a1f418288}
+      \strng{authorfullhashraw}{43bef79daf6be7eeabe93c7a1f418288}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{Safety Standards Series No. GSR Part 3}
+      \field{title}{Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards}
+      \field{year}{2018}
+      \true{nocite}
+    \endentry
+    \entry{icrp2007}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e4cc9f997d1a2e544ac92945faf6ea48}{%
+           family={ICRP},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Commission on Radiological Protection}%
+      }
+      \strng{namehash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{fullhash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{fullhashraw}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{bibnamehash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{authorbibnamehash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{authornamehash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{authorfullhash}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \strng{authorfullhashraw}{e4cc9f997d1a2e544ac92945faf6ea48}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{ICRP Publication 103}
+      \field{title}{The 2007 Recommendations of the International Commission on Radiological Protection}
+      \field{year}{2007}
+      \true{nocite}
+    \endentry
+    \entry{jumper2021}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=10a7a824028a842a17d901b4ec09993d}{%
+           family={Jumper},
+           familyi={J\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{fullhash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{fullhashraw}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{bibnamehash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{authorbibnamehash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{authornamehash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{authorfullhash}{385b84ff9ec134408fea9aeba42f4525}
+      \strng{authorfullhashraw}{385b84ff9ec134408fea9aeba42f4525}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{7873}
+      \field{title}{Highly accurate protein structure prediction with AlphaFold}
+      \field{volume}{596}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{583\bibrangedash 589}
+      \range{pages}{7}
+    \endentry
+    \entry{karplus2002md}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=22033627ea9e44cf135cd78218bcfb8c}{%
+           family={Karplus},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e3178a9be4585bcf2c9079dc74408e63}{%
+           family={McCammon},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{fullhash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{fullhashraw}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{bibnamehash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{authorbibnamehash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{authornamehash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{authorfullhash}{ec48028a53737a94fdfac5a71e779c78}
+      \strng{authorfullhashraw}{ec48028a53737a94fdfac5a71e779c78}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Structural Biology}
+      \field{number}{9}
+      \field{title}{Molecular dynamics simulations of biomolecules}
+      \field{volume}{9}
+      \field{year}{2002}
+      \true{nocite}
+      \field{pages}{646\bibrangedash 652}
+      \range{pages}{7}
+    \endentry
+    \entry{krane1987nuclear}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=64da2dfacb552fdff861e21b3e047ea6}{%
+           family={Krane},
+           familyi={K\bibinitperiod},
+           given={Kenneth\bibnamedelima S.},
+           giveni={K\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{fullhash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{fullhashraw}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{bibnamehash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{authorbibnamehash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{authornamehash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{authorfullhash}{64da2dfacb552fdff861e21b3e047ea6}
+      \strng{authorfullhashraw}{64da2dfacb552fdff861e21b3e047ea6}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Introductory Nuclear Physics}
+      \field{year}{1987}
+      \true{nocite}
+    \endentry
+    \entry{luo2022iot}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8e5e7d22e5fbcb53cb046f5199bbbeb1}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b43baa442e95d644833265799c08ee8d}
+      \strng{fullhash}{b43baa442e95d644833265799c08ee8d}
+      \strng{fullhashraw}{b43baa442e95d644833265799c08ee8d}
+      \strng{bibnamehash}{b43baa442e95d644833265799c08ee8d}
+      \strng{authorbibnamehash}{b43baa442e95d644833265799c08ee8d}
+      \strng{authornamehash}{b43baa442e95d644833265799c08ee8d}
+      \strng{authorfullhash}{b43baa442e95d644833265799c08ee8d}
+      \strng{authorfullhashraw}{b43baa442e95d644833265799c08ee8d}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Laboratory Automation}
+      \field{title}{Internet of Things (IoT) in the laboratory: A review of recent developments and challenges}
+      \field{year}{2022}
+      \true{nocite}
+    \endentry
+    \entry{mcgee2004food}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d96fb75fa4bf7d3bef7428f04ab865d4}{%
+           family={McGee},
+           familyi={M\bibinitperiod},
+           given={Harold},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Scribner}%
+      }
+      \strng{namehash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{fullhash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{fullhashraw}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{bibnamehash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{authorbibnamehash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{authornamehash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{authorfullhash}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \strng{authorfullhashraw}{d96fb75fa4bf7d3bef7428f04ab865d4}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{On Food and Cooking: The Science and Lore of the Kitchen}
+      \field{year}{2004}
+      \true{nocite}
+    \endentry
+    \entry{meijering2012}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bfe8d6cdd9efe2d22e41d4849b39f6a0}{%
+           family={Meijering},
+           familyi={M\bibinitperiod},
+           given={Erik},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{fullhash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{fullhashraw}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{bibnamehash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{authorbibnamehash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{authornamehash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{authorfullhash}{d732114c3e1836ba1f34ee9594aa723f}
+      \strng{authorfullhashraw}{d732114c3e1836ba1f34ee9594aa723f}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Methods in Enzymology}
+      \field{title}{Methods for cell and particle tracking}
+      \field{volume}{504}
+      \field{year}{2012}
+      \true{nocite}
+      \field{pages}{183\bibrangedash 200}
+      \range{pages}{18}
+    \endentry
+    \entry{mettler2012nuclear}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bfcd61c9af1853237d3089b7a1e30805}{%
+           family={Mettler},
+           familyi={M\bibinitperiod},
+           given={F.\bibnamedelimi A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f4f07a5d857fdb47cb3c76daf06b06b}{%
+           family={Guiberteau},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier Health Sciences}%
+      }
+      \strng{namehash}{5307b303f0953d943f188adfd081afa4}
+      \strng{fullhash}{5307b303f0953d943f188adfd081afa4}
+      \strng{fullhashraw}{5307b303f0953d943f188adfd081afa4}
+      \strng{bibnamehash}{5307b303f0953d943f188adfd081afa4}
+      \strng{authorbibnamehash}{5307b303f0953d943f188adfd081afa4}
+      \strng{authornamehash}{5307b303f0953d943f188adfd081afa4}
+      \strng{authorfullhash}{5307b303f0953d943f188adfd081afa4}
+      \strng{authorfullhashraw}{5307b303f0953d943f188adfd081afa4}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Essentials of Nuclear Medicine Imaging}
+      \field{year}{2012}
+      \true{nocite}
+    \endentry
+    \entry{moffitt2008}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e83fb6765c8b1faca8ca7128855f19f2}{%
+           family={Moffitt},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{fullhash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{fullhashraw}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{bibnamehash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{authorbibnamehash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{authornamehash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{authorfullhash}{b8d19514db3d4b6985a27fcf1697577f}
+      \strng{authorfullhashraw}{b8d19514db3d4b6985a27fcf1697577f}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Biochemistry}
+      \field{title}{Recent advances in optical tweezers}
+      \field{volume}{77}
+      \field{year}{2008}
+      \true{nocite}
+      \field{pages}{205\bibrangedash 228}
+      \range{pages}{24}
+    \endentry
+    \entry{morton2008physical}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eaced6e0afa0811921135a6c67f923d3}{%
+           family={Morton},
+           familyi={M\bibinitperiod},
+           given={W.\bibnamedelimi E.},
+           giveni={W\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=93e88333f1db66952ad83edef8a27f80}{%
+           family={Hearle},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi S.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Woodhead Publishing}%
+      }
+      \strng{namehash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{fullhash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{fullhashraw}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{bibnamehash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{authorbibnamehash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{authornamehash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{authorfullhash}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \strng{authorfullhashraw}{7f31be0eccc6afeb65aa4ca10f084e72}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{4}
+      \field{title}{Physical Properties of Textile Fibres}
+      \field{year}{2008}
+      \true{nocite}
+    \endentry
+    \entry{nelson2020biological}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=863383fd24e83eff57a68dc09a7d4fce}{%
+           family={Nelson},
+           familyi={N\bibinitperiod},
+           given={Philip},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Chiliagon Science}%
+      }
+      \strng{namehash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{fullhash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{fullhashraw}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{bibnamehash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{authorbibnamehash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{authornamehash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{authorfullhash}{863383fd24e83eff57a68dc09a7d4fce}
+      \strng{authorfullhashraw}{863383fd24e83eff57a68dc09a7d4fce}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Student}
+      \field{title}{Biological Physics: Energy, Information, Life}
+      \field{year}{2020}
+      \true{nocite}
+    \endentry
+    \entry{nist2019si}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a44b6b00e5eebd7494e1fd00658685e2}{%
+           family={NIST},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhashraw}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{bibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorbibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authornamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhashraw}{a44b6b00e5eebd7494e1fd00658685e2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{NIST Special Publication 330}
+      \field{title}{The International System of Units (SI)}
+      \field{year}{2019}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.nist.gov/pml/owm/metric-si/si-units
+      \endverb
+      \verb{url}
+      \verb https://www.nist.gov/pml/owm/metric-si/si-units
+      \endverb
+    \endentry
+    \entry{nogales2015cryoem}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9c741f5c56ad0dbb496f3c5aba33d3d2}{%
+           family={Nogales},
+           familyi={N\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e8439382b2d10dd094afb5c6f6be8e01}{%
+           family={Scheres},
+           familyi={S\bibinitperiod},
+           given={S.\bibnamedelimi H.},
+           giveni={S\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{fullhash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{fullhashraw}{30d9832656e3e606b98a156f8d74c017}
+      \strng{bibnamehash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{authorbibnamehash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{authornamehash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{authorfullhash}{30d9832656e3e606b98a156f8d74c017}
+      \strng{authorfullhashraw}{30d9832656e3e606b98a156f8d74c017}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Molecular Cell}
+      \field{number}{4}
+      \field{title}{Cryo-EM: A unique tool for the visualization of macromolecular complexity}
+      \field{volume}{58}
+      \field{year}{2015}
+      \true{nocite}
+      \field{pages}{677\bibrangedash 689}
+      \range{pages}{13}
+    \endentry
+    \entry{noji1997rotation}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=711a2122485c7f1e677e412e9002d027}{%
+           family={Noji},
+           familyi={N\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{fullhash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{fullhashraw}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{bibnamehash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{authorbibnamehash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{authornamehash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{authorfullhash}{05deb99a2caee4d3c5f362df4e79a288}
+      \strng{authorfullhashraw}{05deb99a2caee4d3c5f362df4e79a288}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{6622}
+      \field{title}{Direct observation of the rotation of F1-ATPase}
+      \field{volume}{386}
+      \field{year}{1997}
+      \true{nocite}
+      \field{pages}{299\bibrangedash 302}
+      \range{pages}{4}
+    \endentry
+    \entry{openstax2021microbiology}{book}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=7b52f230701155d20a174bb993ee581b}{%
+           family={Parker},
+           familyi={P\bibinitperiod},
+           given={Nina},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4fe499ca17b65720713704a8faa6bf26}{%
+           family={Schneegurt},
+           familyi={S\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92b9cc66a9359eaa76a9fb16d97a6b49}{%
+           family={Tu},
+           familyi={T\bibinitperiod},
+           given={Anh-Hue\bibnamedelima Thi},
+           giveni={A\bibinithyphendelim H\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5a2573030a036614a114b999dd8532d2}{%
+           family={Lister},
+           familyi={L\bibinitperiod},
+           given={Philip},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1a230e085ff3523469ada50d603eaf24}{%
+           family={Forster},
+           familyi={F\bibinitperiod},
+           given={Brian\bibnamedelima M.},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {OpenStax, Rice University}%
+      }
+      \strng{namehash}{9126875ec7aa7fe27bddf0481c9a391c}
+      \strng{fullhash}{e43c473df3de4a17562796b390283777}
+      \strng{fullhashraw}{e43c473df3de4a17562796b390283777}
+      \strng{bibnamehash}{e43c473df3de4a17562796b390283777}
+      \strng{authorbibnamehash}{e43c473df3de4a17562796b390283777}
+      \strng{authornamehash}{9126875ec7aa7fe27bddf0481c9a391c}
+      \strng{authorfullhash}{e43c473df3de4a17562796b390283777}
+      \strng{authorfullhashraw}{e43c473df3de4a17562796b390283777}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Microbiology}
+      \field{year}{2021}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://openstax.org/details/books/microbiology
+      \endverb
+      \verb{url}
+      \verb https://openstax.org/details/books/microbiology
+      \endverb
+    \endentry
+    \entry{phillips2012}{book}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db7f39acd822484a5ceba469cc4e3b88}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Rob},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Garland Science}%
+      }
+      \strng{namehash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{fullhash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{fullhashraw}{d832efb041ee3f673101a773a940ec4e}
+      \strng{bibnamehash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{authorbibnamehash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{authornamehash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{authorfullhash}{d832efb041ee3f673101a773a940ec4e}
+      \strng{authorfullhashraw}{d832efb041ee3f673101a773a940ec4e}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{Physical Biology of the Cell}
+      \field{year}{2012}
+      \true{nocite}
+    \endentry
+    \entry{purcell1977}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6c864a5d1f1695b310d2cab6b3a8dd37}{%
+           family={Purcell},
+           familyi={P\bibinitperiod},
+           given={E.\bibnamedelimi M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{fullhash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{fullhashraw}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{bibnamehash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{authorbibnamehash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{authornamehash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{authorfullhash}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \strng{authorfullhashraw}{6c864a5d1f1695b310d2cab6b3a8dd37}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Journal of Physics}
+      \field{number}{1}
+      \field{title}{Life at low Reynolds number}
+      \field{volume}{45}
+      \field{year}{1977}
+      \true{nocite}
+      \field{pages}{3\bibrangedash 11}
+      \range{pages}{9}
+    \endentry
+    \entry{sbalzarini2005}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2b5d35cffc62a1f408a2144cf56d4c84}{%
+           family={Sbalzarini},
+           familyi={S\bibinitperiod},
+           given={I.\bibnamedelimi F.},
+           giveni={I\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9cdc018daaa0bde3fb08bd157c9837f5}{%
+           family={Koumoutsakos},
+           familyi={K\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{fullhash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{fullhashraw}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{bibnamehash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{authorbibnamehash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{authornamehash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{authorfullhash}{071eb4deab84a1366ae60a9eefaac9d1}
+      \strng{authorfullhashraw}{071eb4deab84a1366ae60a9eefaac9d1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Structural Biology}
+      \field{number}{2}
+      \field{title}{Feature point tracking and trajectory analysis for video imaging in cell biology}
+      \field{volume}{151}
+      \field{year}{2005}
+      \true{nocite}
+      \field{pages}{182\bibrangedash 195}
+      \range{pages}{14}
+    \endentry
+    \entry{serway2019}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=72329d3aad3446186cd98b6bb63ab1d9}{%
+           family={Serway},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a8b707c4ccf27ea4fbdff39ceac46fc7}{%
+           family={Jewett},
+           familyi={J\bibinitperiod},
+           given={J.\bibnamedelimi W.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cengage Learning}%
+      }
+      \strng{namehash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{fullhash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{fullhashraw}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{bibnamehash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{authorbibnamehash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{authornamehash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{authorfullhash}{fb98ae6d968faa32ef51f78191fe393f}
+      \strng{authorfullhashraw}{fb98ae6d968faa32ef51f78191fe393f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{10}
+      \field{title}{Physics for Scientists and Engineers with Modern Physics}
+      \field{year}{2019}
+      \true{nocite}
+    \endentry
+    \entry{tinevez2017trackmate}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ad9222bbd52d3ab796c3a2138b327c12}{%
+           family={Tinevez},
+           familyi={T\bibinitperiod},
+           given={J.\bibnamedelimi Y.},
+           giveni={J\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{fullhash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{fullhashraw}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{bibnamehash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{authorbibnamehash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{authornamehash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{authorfullhash}{28bef9ec856c4adcba8d529f513efdb9}
+      \strng{authorfullhashraw}{28bef9ec856c4adcba8d529f513efdb9}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Methods}
+      \field{title}{TrackMate: An open and extensible platform for single-particle tracking}
+      \field{volume}{115}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{80\bibrangedash 90}
+      \range{pages}{11}
+    \endentry
+    \entry{young2020}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cdcb55db9d535bec955f5911f1ac4e59}{%
+           family={Young},
+           familyi={Y\bibinitperiod},
+           given={Hugh\bibnamedelima D.},
+           giveni={H\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=073003dafd6f7a0d40236b25403e4573}{%
+           family={Freedman},
+           familyi={F\bibinitperiod},
+           given={Roger\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson}%
+      }
+      \strng{namehash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{fullhash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{fullhashraw}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{bibnamehash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{authorbibnamehash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{authornamehash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{authorfullhash}{f41741dd065bae8cbcbaeee29424c299}
+      \strng{authorfullhashraw}{f41741dd065bae8cbcbaeee29424c299}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{15}
+      \field{title}{University Physics with Modern Physics}
+      \field{year}{2020}
+      \true{nocite}
+    \endentry
+    \entry{zagorski2014sterilization}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e2ec3f938d806f906304436be5d1d20e}{%
+           family={Zagorski},
+           familyi={Z\bibinitperiod},
+           given={Z.\bibnamedelimi P.},
+           giveni={Z\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{fullhash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{fullhashraw}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{bibnamehash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{authorbibnamehash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{authornamehash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{authorfullhash}{e2ec3f938d806f906304436be5d1d20e}
+      \strng{authorfullhashraw}{e2ec3f938d806f906304436be5d1d20e}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nukleonika}
+      \field{number}{1}
+      \field{title}{Radiation sterilization of medical devices}
+      \field{volume}{59}
+      \field{year}{2014}
+      \true{nocite}
+      \field{pages}{3\bibrangedash 9}
+      \range{pages}{7}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

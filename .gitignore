@@ -1,0 +1,10 @@
+# Private student database
+src/data/students.json
+
+# Large PDF files and generated assets
+exports/pdf/
+*.pdf
+
+# Environment configs and dependencies
+.env
+vendor/

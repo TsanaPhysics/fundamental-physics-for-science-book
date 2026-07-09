@@ -1,0 +1,59 @@
+% preamble.tex - Configuration for Physics Academy Book
+\usepackage{fontspec}
+\usepackage{geometry}
+\geometry{a4paper, left=3cm, right=2.5cm, top=2.5cm, bottom=2.5cm}
+
+% Thai Language Support
+\usepackage[english,thai]{babel}
+\setmainfont{TH SarabunPSK}
+\newfontfamily\thaifont{TH SarabunPSK}[Script=Thai]
+
+% Mathematical Packages
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{mathtools}
+
+% Graphics and Colors
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{RBRUOrange}{HTML}{FF6B00}
+\definecolor{SoftGray}{HTML}{F4F4F4}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+
+% Bibliography - APA 7th Edition
+\usepackage[style=apa, backend=biber]{biblatex}
+\addbibresource{backmatter/references.bib}
+
+% Hyperlinks
+\usepackage[colorlinks=true, linkcolor=black, citecolor=blue, urlcolor=blue]{hyperref}
+
+% Custom Box for Summary and Key Concepts
+\usepackage[most]{tcolorbox}
+\newtcolorbox{summarybox}[1]{
+    colback=RBRUOrange!5!white,
+    colframe=RBRUOrange,
+    fonttitle=\bfseries,
+    title=#1,
+    arc=3mm
+}
+
+\newtcolorbox{exercisebox}[1]{
+    colback=blue!5!white,
+    colframe=blue!70!black,
+    fonttitle=\bfseries,
+    title=#1,
+    arc=3mm
+}
+
+% Heading Styles
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{RBRUOrange}}
+  {\chaptertitlename\ \thechapter}
+  {20pt}{\Huge}
+
+% Floating Images Directory
+\graphicspath{{figures/}}

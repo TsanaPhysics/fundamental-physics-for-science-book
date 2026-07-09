@@ -1,0 +1,137 @@
+% preamble.tex - Configuration for Physics Academy Book
+\usepackage{fontspec}
+
+% Page Geometry (A4 margins based on physics_textbook_v2.pdf)
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    top=25mm,
+    bottom=25mm,
+    left=25mm,
+    right=20mm,
+    footskip=0.5in
+}
+
+% Justification & Line Breaking for Thai
+\XeTeXlinebreaklocale "th"
+\XeTeXlinebreakskip = 0pt plus 1pt
+\XeTeXdashbreakstate=1
+\sloppy
+
+% Thai Font Setup (Legacy configuration)
+\usepackage{setspace}
+\setstretch{1.5}
+\setmainfont{TH SarabunPSK}[Scale=1.25, HyphenChar=None]
+\newfontfamily\thaifont{TH SarabunPSK}[Script=Thai, Scale=1.25, HyphenChar=None]
+
+% Thai Localization Labels (Manual override for stability)
+\renewcommand{\contentsname}{สารบัญ}
+\renewcommand{\listfigurename}{สารบัญภาพ}
+\renewcommand{\listtablename}{สารบัญตาราง}
+\renewcommand{\chaptername}{บทที่}
+\renewcommand{\appendixname}{ภาคผนวก}
+\renewcommand{\bibname}{รายการอ้างอิง}
+\renewcommand{\indexname}{ดัชนีสืบค้น}
+\renewcommand{\figurename}{ภาพที่}
+\renewcommand{\tablename}{ตารางที่}
+
+% Paragraph Indentation (1.5em for ALL paragraphs)
+\usepackage{indentfirst}
+\setlength{\parindent}{1.5em}
+
+% Mathematical Packages
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{mathtools}
+
+% Graphics and Colors
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{RBRUOrange}{HTML}{FF8C00}
+\definecolor{AcademicBlue}{HTML}{1A237E}
+\definecolor{TableHeaderGray}{HTML}{EFEFEF}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{colortbl}
+
+% Table Styling: 16pt, Left aligned body, Bold centered gray header
+\newcommand{\grayrow}{\rowcolor{TableHeaderGray}}
+
+% Heading Styles (titlesec)
+\usepackage{titlesec}
+
+% Chapter: 22pt, Bold, Academic Blue
+\titleformat{\chapter}[display]
+  {\fontsize{22pt}{26.4pt}\selectfont\bfseries\color{AcademicBlue}}
+  {\chaptertitlename\ \thechapter}
+  {10pt}{\fontsize{22pt}{26.4pt}\selectfont}
+
+% Section: 18pt, Bold
+\titleformat{\section}
+  {\fontsize{18pt}{21.6pt}\selectfont\bfseries}
+  {\thesection}
+  {1em}{}
+
+% Subsection: 16pt, Bold
+\titleformat{\subsection}
+  {\fontsize{16pt}{19.2pt}\selectfont\bfseries}
+  {\thesubsection}
+  {1em}{}
+
+% Captions: 16pt, Bold Label, Table Above, Figure Below
+\usepackage[font={small}]{caption}
+\DeclareCaptionFont{16pt}{\fontsize{16pt}{19.2pt}\selectfont}
+\captionsetup{
+    font=16pt,
+    labelfont=bf,
+    textfont=normalfont,
+    labelsep=space,
+    justification=justified, singlelinecheck=false
+}
+\captionsetup[table]{position=top, skip=10pt}
+\captionsetup[figure]{position=bottom, skip=10pt}
+
+% Bibliography - Force English for APA stability in Thai documents
+\usepackage[style=apa, backend=biber, language=english]{biblatex}
+\addbibresource{backmatter/references.bib}
+
+% Hyperlinks
+\usepackage[colorlinks=true, linkcolor=black, citecolor=blue, urlcolor=blue]{hyperref}
+\usepackage{bookmark}
+\usepackage{qrcode}
+\usepackage{marginnote}
+\usepackage{imakeidx}
+\makeindex[columns=2, title=ดัชนีสืบค้น, intoc]
+
+% Custom Command for XR Lab Link
+\newcommand{\xrlink}[2]{
+    \begin{marginnote}[0pt]
+        \centering
+        \qrcode[height=1.5cm]{http://localhost/new_book2026/physics4microbio2026/simulations/#1}
+        \par\vspace{2pt}
+        {\fontsize{8pt}{9.6pt}\selectfont \textbf{3D Lab:} \\ #2}
+    \end{marginnote}
+}
+
+% Custom Box for Summary and Key Concepts
+\usepackage[most]{tcolorbox}
+\newtcolorbox{summarybox}[1]{
+    colback=RBRUOrange!5!white,
+    colframe=RBRUOrange,
+    fonttitle=\bfseries,
+    title=#1,
+    arc=3mm
+}
+
+\newtcolorbox{exercisebox}[1]{
+    colback=blue!5!white,
+    colframe=blue!70!black,
+    fonttitle=\bfseries,
+    title=#1,
+    arc=3mm
+}
+
+% Floating Images Directory
+\graphicspath{{figures/}{../assets/images/}}

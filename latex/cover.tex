@@ -1,0 +1,99 @@
+% cover.tex - Standalone Cover Page (Front & Back)
+\documentclass[a4paper,oneside]{article}
+\usepackage{fontspec}
+\usepackage{geometry}
+\geometry{a4paper, margin=0mm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{setspace}
+
+\XeTeXlinebreaklocale "th"
+\XeTeXlinebreakskip = 0pt plus 1pt
+\XeTeXdashbreakstate=1
+
+\setmainfont{TH SarabunPSK}[Scale=1.25, HyphenChar=None]
+\newfontfamily\thaifont{TH SarabunPSK}[Script=Thai, Scale=1.25, HyphenChar=None]
+
+\definecolor{RBRUOrange}{HTML}{FF8C00}
+\definecolor{AcademicBlue}{HTML}{1A237E}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% --- FRONT COVER ---
+\begin{titlepage}
+    \begin{tikzpicture}[remember picture,overlay]
+        % Background Image
+        \node[inner sep=0pt, anchor=center] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight]{figures/cover_option_2.png}};
+        
+        % Full Page Tint to soften background noise
+        \fill[black!30!AcademicBlue, opacity=0.6] (current page.north west) rectangle (current page.south east);
+        
+        % Left border accent
+        \fill[RBRUOrange] (current page.north west) rectangle ([xshift=1.2cm]current page.south west);
+        
+        % Inner frame / container for content
+        \node[draw=white!30!AcademicBlue, fill=AcademicBlue!90!black, opacity=0.92, rounded corners=15pt, minimum width=15.0cm, minimum height=23.5cm, anchor=center] at ([xshift=0.6cm]current page.center) {};
+    \end{tikzpicture}
+    
+    \begin{center}
+        \vspace*{0.8cm}
+        
+        \hspace*{1.2cm}
+        \begin{minipage}{13.5cm}
+            \centering
+            % Header Logo / Subtitle
+            {\fontsize{16pt}{19.2pt}\selectfont \bfseries \color{RBRUOrange} เอกสารคำสอน (Teaching Document)}\\[0.3cm]
+            {\fontsize{13pt}{15.6pt}\selectfont \color{white!85!cyan} คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี}\\[1.8cm]
+            
+            % Title
+            \begin{spacing}{1.3}
+                {\fontsize{34pt}{40.8pt}\selectfont \bfseries \color{white} ฟิสิกส์พื้นฐาน\\และปัญญาประดิษฐ์}\\[0.4cm]
+                {\fontsize{18pt}{21.6pt}\selectfont \color{white!80!cyan} Fundamental Physics and Artificial Intelligence}\\[1.5cm]
+            \end{spacing}
+            
+            % Target Audience Tagline
+            {\fontsize{13.5pt}{18pt}\selectfont \color{white}
+            สำหรับนักศึกษาสาขาวิชาจุลชีววิทยา\\สาขาวิชาวิทยาศาสตร์สิ่งแวดล้อม และสาขาวิชาคหกรรมศาสตร์}\\[3.0cm]
+            
+            \vfill
+            
+            % Author Info
+            {\fontsize{18pt}{21.6pt}\selectfont \bfseries \color{RBRUOrange} ชีวะ ทัศนา   มหาวิทยาลัยราชภัฏรำไพพรรณี}\\[0.2cm]
+            {\fontsize{13pt}{15.6pt}\selectfont \color{white} วท.บ. (ฟิสิกส์), วท.ม. (ฟิสิกส์), ปร.ด. (ฟิสิกส์)}\\[1.5cm]
+            
+            % Footer Year
+            {\fontsize{13pt}{15.6pt}\selectfont \color{white!70!gray} ปีการศึกษา 2569}
+        \end{minipage}
+        
+    \end{center}
+\end{titlepage}
+
+\newpage
+
+% --- BACK COVER ---
+\begin{titlepage}
+    \begin{tikzpicture}[remember picture,overlay]
+        % Background Image (AI generated new cover)
+        \node[inner sep=0pt, anchor=center] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight]{figures/cover_back.png}};
+        
+        % Semi-transparent decorative overlay at the bottom for publisher details
+        \node[draw=white!20!AcademicBlue, fill=AcademicBlue!90!black, opacity=0.9, rounded corners=10pt, minimum width=14.0cm, minimum height=4cm, anchor=south] at ([yshift=2.5cm]current page.south) {};
+    \end{tikzpicture}
+    
+    \begin{center}
+        \vfill
+        \vspace*{18cm}
+        
+        \begin{minipage}{13cm}
+            \centering
+            {\fontsize{15pt}{18pt}\selectfont \bfseries \color{RBRUOrange} ตำราฟิสิกส์พื้นฐานและปัญญาประดิษฐ์}\\[0.2cm]
+            {\fontsize{11pt}{13.2pt}\selectfont \color{white} พิมพ์ครั้งที่ 1 (พ.ศ. 2569)}\\[0.2cm]
+            {\fontsize{10pt}{12pt}\selectfont \color{white!70!gray} คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี}
+        \end{minipage}
+    \end{center}
+\end{titlepage}
+
+\end{document}

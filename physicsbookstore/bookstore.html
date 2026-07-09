@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ร้านหนังสือออนไลน์ ฟิสิกส์พื้นฐาน | ชีวะ ทัศนา</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/src/Style/stPageFlip.css">
+<link rel="stylesheet" href="bookstore/style.css">
+</head>
+<body>
+
+<div class="aurora"><span></span><span></span><span></span></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="#top" class="brand"><span class="dot"></span>ร้านหนังสือ · ฟิสิกส์พื้นฐาน</a>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="search-input" class="search-input" placeholder="ค้นหาชื่อเล่ม สาขาวิชา…">
+    </div>
+    <div class="header-actions">
+      <select id="sort-select" class="sort-select">
+        <option value="newest">มาใหม่ล่าสุด</option>
+        <option value="title">ชื่อ A-Z</option>
+        <option value="category">สาขาวิชา</option>
+      </select>
+      <button class="btn btn-ghost btn-small donate-btn">☕ สนับสนุน</button>
+      <a href="promo.html" class="btn btn-ghost btn-small">หน้าโปรโมท</a>
+    </div>
+  </div>
+</header>
+
+<header class="hero" id="top">
+  <div class="container">
+    <span class="eyebrow">ร้านหนังสือดิจิทัล · อ่านออนไลน์ฟรี</span>
+    <h1>เปิดอ่านฟิสิกส์พื้นฐาน<br>แบบพลิกหน้าหนังสือจริง</h1>
+    <p class="lead">
+      หนังสือฟิสิกส์ประยุกต์ <span id="hero-book-count">-</span> เล่ม เฉพาะสาขาวิชา อ่านออนไลน์ได้ทันทีแบบพลิกหน้าเสมือนหนังสือจริง
+      หรือดาวน์โหลด PDF เก็บไว้อ่านออฟไลน์ก็ได้ ฟรีทุกเล่ม
+    </p>
+    <div class="cta-row" style="margin-top:26px;">
+      <button class="btn btn-neon donate-btn">☕ สนับสนุนผู้เขียน</button>
+    </div>
+  </div>
+</header>
+
+<section class="featured-section">
+  <div class="container">
+    <div class="featured-head">
+      <h2>✨ หนังสือแนะนำ <span class="tag">มาใหม่</span></h2>
+    </div>
+    <div class="featured-strip" id="featured-strip"></div>
+  </div>
+</section>
+
+<section id="catalog">
+  <div class="container">
+    <div class="section-head">
+      <h2>หนังสือทั้งหมด</h2>
+      <span class="result-count" id="result-count">- เล่ม</span>
+    </div>
+    <div class="book-grid" id="book-grid"></div>
+    <div class="empty-state" id="empty-state" hidden>ไม่พบหนังสือที่ตรงกับคำค้นหา ลองคำอื่นดูนะครับ</div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 ชีวะ ทัศนา · สาขาวิชาดิจิทัลการเกษตรและสิ่งแวดล้อม คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี ·
+    <a href="promo.html">กลับหน้าโปรโมทหนังสือ</a>
+  </div>
+</footer>
+
+<!-- โมดัลตัวอ่านหนังสือแบบพลิกหน้า -->
+<div class="reader-modal" id="reader-modal" hidden>
+  <div class="reader-top">
+    <div class="reader-title" id="reader-title">กำลังโหลด…</div>
+    <div class="reader-top-actions">
+      <button class="icon-btn" id="reader-fullscreen" title="เต็มจอ">⛶</button>
+      <button class="icon-btn" id="reader-close" title="ปิด">✕</button>
+    </div>
+  </div>
+  <div class="reader-stage" id="reader-stage">
+    <div class="reader-loading" id="reader-loading">
+      <div class="spinner"></div>
+      <div>กำลังเตรียมหนังสือสำหรับอ่านออนไลน์…</div>
+      <div class="reader-progress"><div class="reader-progress-fill" id="reader-progress-fill"></div></div>
+    </div>
+    <div id="flip-book" hidden></div>
+    <div id="simple-view" hidden></div>
+  </div>
+  <div class="reader-bottom">
+    <button class="reader-nav-btn" id="reader-prev" disabled>‹</button>
+    <span class="reader-page-indicator" id="reader-page-indicator">-</span>
+    <button class="reader-nav-btn" id="reader-next" disabled>›</button>
+  </div>
+</div>
+
+<!-- โมดัลสนับสนุนผู้เขียน (Donate) -->
+<div class="donate-modal" id="donate-modal" hidden>
+  <div class="donate-card">
+    <button class="donate-close" id="donate-close" aria-label="ปิด">✕</button>
+    <h3 class="donate-title">☕ เลี้ยงกาแฟผู้เขียนสักแก้ว</h3>
+    <p class="donate-sub">สแกน QR ด้วยแอปธนาคาร (พร้อมเพย์)</p>
+    <img class="donate-qr" src="shared/promptpay-qr.png" alt="PromptPay QR Code">
+    <div class="donate-meta">
+      พร้อมเพย์ <b>093-742-2654</b><br>
+      นายชีวะ ทัศนา · ธนาคารกรุงเทพ
+    </div>
+    <p class="donate-thanks">สนับสนุนค่ากาแฟเอสเพรสโซ่ปั่นหวาน 25% ตามกำลังและความสมัครใจ ขอบคุณที่แวะเข้ามาอ่านหนังสือฟิสิกส์พื้นฐานครับ</p>
+  </div>
+</div>
+
+<!-- กล่องแจ้งความคืบหน้าการดาวน์โหลด -->
+<div class="dl-toast-wrap" id="dl-toast-wrap"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script src="shared/books-data.js"></script>
+<script src="bookstore/app.js"></script>
+<script src="bookstore/reader.js"></script>
+</body>
+</html>
